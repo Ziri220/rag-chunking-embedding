@@ -1,0 +1,221 @@
+
+=== Caractères + MiniLM : 749 vecteurs indexés pour 749 chunks ===
+
+=== Mots + MiniLM : 575 vecteurs indexés pour 575 chunks ===
+
+=== Phrases + MiniLM : 662 vecteurs indexés pour 662 chunks ===
+
+=== Paragraphes + MiniLM : 379 vecteurs indexés pour 379 chunks ===
+
+Question : Qu'est-ce qu'un pare-feu ?
+1. score=0.669 | doc05_pare_feu_informatique.txt | page None
+au théâtre, le déclenchement d'un mécanisme pare-feu (ou coupe-feu) permet d'éviter la propagation du feu de la salle vers la scène ;
+dans le domaine de l'architecture, il fait référence aux portes coupe-feu ou à tout autre dispositif constructif des
+
+2. score=0.589 | doc05_pare_feu_informatique.txt | page None
+les données elles-mêmes (taille, correspondance à un motif, etc.) ;
+les utilisateurs pour les plus récents.
+Un pare-feu fait souvent office de routeur et permet ainsi d'isoler le réseau en plusieurs zones de sécurité appelées zones démilitarisées ou 
+
+3. score=0.565 | doc05_pare_feu_informatique.txt | page None
+Un pare-feu (de l'anglais firewall) est un logiciel et/ou matériel permettant de faire respecter la politique de sécurité de réseaux, celle-ci définissant quels sont les types de communications autorisés sur un réseau informatique. Il surveille et co
+
+4. score=0.519 | doc12_système_de_détection_d_intrusion.txt | page None
+Quand un NIDS est positionné en amont d'un pare feu (Fig 1), il pourra alors générer des alertes pour le pare feu qui va pouvoir filtrer le réseau. Placé en aval du pare feu (Fig 2), le NIDS produira moins de faux positifs, car le trafic réseau qu'il
+
+5. score=0.473 | doc05_pare_feu_informatique.txt | page None
+=== Pare-feux applicatifs ===
+Dernière génération de pare-feux, ils vérifient la complète conformité du paquet à un protocole attendu. Par exemple, ce type de pare-feu permet de vérifier que seul le protocole HTTP passe par le port TCP 80. Ce traitem
+
+
+Question : Comment fonctionne une injection SQL ?
+1. score=0.659 | doc14_injection_sql.txt | page None
+La faille SQLi, abréviation de SQL Injection, soit injection SQL en français, est un groupe de méthodes d'exploitation de faille de sécurité d'une application interagissant avec une base de données. Elle permet d'injecter dans la requête SQL en cours
+
+2. score=0.590 | doc14_injection_sql.txt | page None
+Le 8 novembre 2010, un pirate roumain appelé TinKode utilise une attaque par injection SQL pour paralyser le site de la Royal Navy en Angleterre.
+Le 11 avril 2011, l’ensemble du réseau Barracuda est victime d’une attaque par injection SQL. Identifian
+
+3. score=0.534 | doc14_injection_sql.txt | page None
+=== Attaquer la requête ===
+Imaginons à présent que le script PHP exécutant cette requête ne vérifie pas les données entrantes pour garantir sa sécurité. Un hacker pourrait alors fournir les informations suivantes :
+Utilisateur : Dupont';--
+Mot de pa
+
+4. score=0.529 | doc14_injection_sql.txt | page None
+== Notes et références ==
+== Voir aussi ==
+=== Articles connexes ===
+Vulnérabilité (informatique)
+Cross-site scripting
+Metasploit, un outil de test d'intrusion open-source incluant des tests d'injection SQL
+Portail de la sécurité des systèmes d'infor
+
+5. score=0.527 | doc14_injection_sql.txt | page None
+=== En PHP ===
+Les « magic quotes » étaient utilisées par défaut dans la configuration de PHP. Elles permettaient qu'un caractère d’échappement soit automatiquement placé devant les apostrophes et guillemets dangereux.
+Certaines failles de sécurité e
+
+
+Question : Qu'est-ce qu'un rançongiciel ?
+1. score=0.589 | doc07_rançongiciel.txt | page None
+Un rançongiciel (de l'anglais ransomware [ˈɹænsəmwɛɚ]), logiciel rançonneur, logiciel de rançon ou logiciel d'extorsion, est un logiciel malveillant qui prend en otage des données personnelles. Pour ce faire, un rançongiciel chiffre des données perso
+
+2. score=0.548 | doc07_rançongiciel.txt | page None
+Dans tous les cas, un rançongiciel va tenter d'extorquer de l'argent à l'utilisateur, en lui faisant acheter soit un programme pour déchiffrer ses fichiers, soit un simple code qui retire tous les verrous appliqués à ses documents bloqués. Les paieme
+
+3. score=0.488 | doc07_rançongiciel.txt | page None
+En mars 2016 sévit KeRanger, le premier rançongiciel visant les systèmes MacOSX. Ce dernier était proposé à l'installation à travers un faux popup de mise à jour du logiciel Transmission. Le certificat du développeur a été révoqué pour limiter la con
+
+4. score=0.467 | doc07_rançongiciel.txt | page None
+== Mode opératoire ==
+Un rançongiciel se propage généralement de la même manière qu'un cheval de Troie (Trojan horse en anglais) : il s'insinue dans le système par exemple par le biais d'un Web Exploit ou d'une campagne de courriels malveillants. Il 
+
+5. score=0.411 | doc02_cryptographie.txt | page None
+De plus, l’inviolabilité des données médicales est remise en question par les développements qui permettent le déchiffrement de ces données. En effet, selon Bourcier et Filippi, l’« anonymat ne semble plus garanti de façon absolue en l’état actuel de
+
+
+=== Caractères + Multilingual-E5 : 749 vecteurs indexés pour 749 chunks ===
+
+=== Mots + Multilingual-E5 : 575 vecteurs indexés pour 575 chunks ===
+
+=== Phrases + Multilingual-E5 : 662 vecteurs indexés pour 662 chunks ===
+
+=== Paragraphes + Multilingual-E5 : 379 vecteurs indexés pour 379 chunks ===
+
+Question : Qu'est-ce qu'un pare-feu ?
+1. score=0.895 | doc05_pare_feu_informatique.txt | page None
+Un pare-feu (de l'anglais firewall) est un logiciel et/ou matériel permettant de faire respecter la politique de sécurité de réseaux, celle-ci définissant quels sont les types de communications autorisés sur un réseau informatique. Il surveille et co
+
+2. score=0.879 | doc05_pare_feu_informatique.txt | page None
+au théâtre, le déclenchement d'un mécanisme pare-feu (ou coupe-feu) permet d'éviter la propagation du feu de la salle vers la scène ;
+dans le domaine de l'architecture, il fait référence aux portes coupe-feu ou à tout autre dispositif constructif des
+
+3. score=0.866 | doc05_pare_feu_informatique.txt | page None
+les données elles-mêmes (taille, correspondance à un motif, etc.) ;
+les utilisateurs pour les plus récents.
+Un pare-feu fait souvent office de routeur et permet ainsi d'isoler le réseau en plusieurs zones de sécurité appelées zones démilitarisées ou 
+
+4. score=0.865 | doc05_pare_feu_informatique.txt | page None
+=== Pare-feu sans état (stateless firewall) ===
+C'est le plus vieux dispositif de filtrage réseau, introduit sur les routeurs. Il regarde chaque paquet indépendamment des autres et le compare à une liste de règles préconfigurées.
+Ces règles peuvent a
+
+5. score=0.864 | doc05_pare_feu_informatique.txt | page None
+=== Pare-feu virtuel ===
+Un pare-feu virtuel (de l'anglais virtual firewall) est un service de pare-feu réseau ou appareil (de l'anglais appliance) fonctionnant complètement en environnement virtuel et qui fournit les fonctions de filtrage de paquet 
+
+
+Question : Comment fonctionne une injection SQL ?
+1. score=0.893 | doc14_injection_sql.txt | page None
+La faille SQLi, abréviation de SQL Injection, soit injection SQL en français, est un groupe de méthodes d'exploitation de faille de sécurité d'une application interagissant avec une base de données. Elle permet d'injecter dans la requête SQL en cours
+
+2. score=0.875 | doc14_injection_sql.txt | page None
+=== Attaquer la requête ===
+Imaginons à présent que le script PHP exécutant cette requête ne vérifie pas les données entrantes pour garantir sa sécurité. Un hacker pourrait alors fournir les informations suivantes :
+Utilisateur : Dupont';--
+Mot de pa
+
+3. score=0.871 | doc14_injection_sql.txt | page None
+Utiliser des procédures stockées, à la place du SQL dynamique. Les données entrées par l'utilisateur sont alors transmises comme paramètres, qui, s'ils sont correctement utilisés par la procédure (par exemple injectés dans une requête paramétrée), év
+
+4. score=0.866 | doc14_injection_sql.txt | page None
+La marque de commentaire fera alors partie de la chaîne, et finalement le serveur SQL répondra qu'il n'y a aucune entrée dans la base de données correspondant à un utilisateur Dupont' -- avec ce mot de passe.
+La fonction addslashes ne suffit pas pour
+
+5. score=0.857 | doc14_injection_sql.txt | page None
+la méthode Stacked queries, la plus dangereuse de toutes. Profitant d'une erreur de configuration du serveur de base de données, cette méthode permet d'exécuter n'importe quelle requête SQL sur le système ciblé, ce qui ne se limite pas seulement à ré
+
+
+Question : Qu'est-ce qu'un rançongiciel ?
+1. score=0.896 | doc07_rançongiciel.txt | page None
+Un rançongiciel (de l'anglais ransomware [ˈɹænsəmwɛɚ]), logiciel rançonneur, logiciel de rançon ou logiciel d'extorsion, est un logiciel malveillant qui prend en otage des données personnelles. Pour ce faire, un rançongiciel chiffre des données perso
+
+2. score=0.852 | doc07_rançongiciel.txt | page None
+== Mode opératoire ==
+Un rançongiciel se propage généralement de la même manière qu'un cheval de Troie (Trojan horse en anglais) : il s'insinue dans le système par exemple par le biais d'un Web Exploit ou d'une campagne de courriels malveillants. Il 
+
+3. score=0.843 | doc07_rançongiciel.txt | page None
+En mars 2016 sévit KeRanger, le premier rançongiciel visant les systèmes MacOSX. Ce dernier était proposé à l'installation à travers un faux popup de mise à jour du logiciel Transmission. Le certificat du développeur a été révoqué pour limiter la con
+
+4. score=0.841 | doc07_rançongiciel.txt | page None
+=== Logiciel de rançon à chiffrement ou crypto-rançongiciel === Le premier rançongiciel référencé est apparu en 1989 : PC Cyborg Trojan, codé par Joseph Popp, possédait une payload qui avertissait l'utilisateur qu'une certaine licence d'un certain lo
+
+5. score=0.841 | doc07_rançongiciel.txt | page None
+En somme, la mise à jour régulière des programmes et logiciels, ainsi qu'une vigilance accrue lors de l'ouverture de pièces jointes, constituent des mesures essentielles dans la prévention des ransomwares et dans la préservation de la sécurité inform
+
+
+=== Caractères + BGE-M3 : 749 vecteurs indexés pour 749 chunks ===
+
+=== Mots + BGE-M3 : 575 vecteurs indexés pour 575 chunks ===
+
+=== Phrases + BGE-M3 : 662 vecteurs indexés pour 662 chunks ===
+
+=== Paragraphes + BGE-M3 : 379 vecteurs indexés pour 379 chunks ===
+
+Question : Qu'est-ce qu'un pare-feu ?
+1. score=0.748 | doc05_pare_feu_informatique.txt | page None
+Un pare-feu (de l'anglais firewall) est un logiciel et/ou matériel permettant de faire respecter la politique de sécurité de réseaux, celle-ci définissant quels sont les types de communications autorisés sur un réseau informatique. Il surveille et co
+
+2. score=0.705 | doc05_pare_feu_informatique.txt | page None
+les données elles-mêmes (taille, correspondance à un motif, etc.) ;
+les utilisateurs pour les plus récents.
+Un pare-feu fait souvent office de routeur et permet ainsi d'isoler le réseau en plusieurs zones de sécurité appelées zones démilitarisées ou 
+
+3. score=0.696 | doc05_pare_feu_informatique.txt | page None
+au théâtre, le déclenchement d'un mécanisme pare-feu (ou coupe-feu) permet d'éviter la propagation du feu de la salle vers la scène ;
+dans le domaine de l'architecture, il fait référence aux portes coupe-feu ou à tout autre dispositif constructif des
+
+4. score=0.655 | doc05_pare_feu_informatique.txt | page None
+ApplicationLayerGateway sur Proventia M,
+Predefined Services sur Juniper ScreenOS
+Stateful Inspection sur Check Point FireWall-1
+=== Pare-feu identifiant ===
+Un pare-feu réalise l’identification des connexions passant à travers le filtre IP. L'admini
+
+5. score=0.653 | doc05_pare_feu_informatique.txt | page None
+=== Pare-feu virtuel ===
+Un pare-feu virtuel (de l'anglais virtual firewall) est un service de pare-feu réseau ou appareil (de l'anglais appliance) fonctionnant complètement en environnement virtuel et qui fournit les fonctions de filtrage de paquet 
+
+
+Question : Comment fonctionne une injection SQL ?
+1. score=0.744 | doc14_injection_sql.txt | page None
+La faille SQLi, abréviation de SQL Injection, soit injection SQL en français, est un groupe de méthodes d'exploitation de faille de sécurité d'une application interagissant avec une base de données. Elle permet d'injecter dans la requête SQL en cours
+
+2. score=0.652 | doc14_injection_sql.txt | page None
+Le 8 novembre 2010, un pirate roumain appelé TinKode utilise une attaque par injection SQL pour paralyser le site de la Royal Navy en Angleterre.
+Le 11 avril 2011, l’ensemble du réseau Barracuda est victime d’une attaque par injection SQL. Identifian
+
+3. score=0.643 | doc14_injection_sql.txt | page None
+=== Attaquer la requête ===
+Imaginons à présent que le script PHP exécutant cette requête ne vérifie pas les données entrantes pour garantir sa sécurité. Un hacker pourrait alors fournir les informations suivantes :
+Utilisateur : Dupont';--
+Mot de pa
+
+4. score=0.637 | doc14_injection_sql.txt | page None
+La marque de commentaire fera alors partie de la chaîne, et finalement le serveur SQL répondra qu'il n'y a aucune entrée dans la base de données correspondant à un utilisateur Dupont' -- avec ce mot de passe.
+La fonction addslashes ne suffit pas pour
+
+5. score=0.634 | doc14_injection_sql.txt | page None
+Le 29 mars 2006, un pirate s’attaque par une injection SQL au site officiel du tourisme indien appartenant au gouvernement.
+En janvier 2008, des dizaines de milliers de PC sont infectées par une injection SQL automatique exploitant une faille de sécu
+
+
+Question : Qu'est-ce qu'un rançongiciel ?
+1. score=0.716 | doc07_rançongiciel.txt | page None
+Un rançongiciel (de l'anglais ransomware [ˈɹænsəmwɛɚ]), logiciel rançonneur, logiciel de rançon ou logiciel d'extorsion, est un logiciel malveillant qui prend en otage des données personnelles. Pour ce faire, un rançongiciel chiffre des données perso
+
+2. score=0.647 | doc07_rançongiciel.txt | page None
+== Mode opératoire ==
+Un rançongiciel se propage généralement de la même manière qu'un cheval de Troie (Trojan horse en anglais) : il s'insinue dans le système par exemple par le biais d'un Web Exploit ou d'une campagne de courriels malveillants. Il 
+
+3. score=0.631 | doc07_rançongiciel.txt | page None
+Dans tous les cas, un rançongiciel va tenter d'extorquer de l'argent à l'utilisateur, en lui faisant acheter soit un programme pour déchiffrer ses fichiers, soit un simple code qui retire tous les verrous appliqués à ses documents bloqués. Les paieme
+
+4. score=0.598 | doc07_rançongiciel.txt | page None
+==== Reveton ====
+En 2012, un nouveau rançongiciel important est apparu : il est connu sous le nom de « Reveton », ou encore « the Police Trojan ». Ce dernier se propageait par des publicités malicieuses (malvertising) qui visent à charger un Web Exp
+
+5. score=0.594 | doc07_rançongiciel.txt | page None
+=== Logiciel de rançon à chiffrement ou crypto-rançongiciel === Le premier rançongiciel référencé est apparu en 1989 : PC Cyborg Trojan, codé par Joseph Popp, possédait une payload qui avertissait l'utilisateur qu'une certaine licence d'un certain lo
+
