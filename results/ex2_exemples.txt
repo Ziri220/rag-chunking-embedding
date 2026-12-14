@@ -1,0 +1,355 @@
+
+########## C1 ##########
+
+--- doc01_pNone_c0001 (doc01_sécurité_des_systèmes_d_information.txt)
+autorisée, le mauvais usage, la modification ou le détournement du système d'information. Assurer la sécurité du système d'information est une activité du management du système d'information.
+La sécur
+
+--- doc08_pNone_c0030 (doc08_authentification_forte.txt)
+e d'un code personnel dans un champ distinct ;
+soit par l'usage d'un dispositif d'authentification sécurisé tel qu'un générateur de code avec clavier, clé USB, lecteur de QR code, etc. en apportant le
+
+--- doc15_pNone_c0143 (doc15_logiciel_malveillant.txt)
+es scientifique, France Culture, 5 février 2020 », sur franceculture.fr, 5 février 2020
+« Les virus et autres maliciels », sur rlwpx.free.fr
+(en) Malwares Complaints : site de lutte contre les auteurs
+
+########## C2 ##########
+
+--- doc01_pNone_c0001 (doc01_sécurité_des_systèmes_d_information.txt)
+maticien. Sa finalité à long terme est de maintenir la confiance des utilisateurs et des clients. La finalité à moyen terme est la cohérence de l’ensemble du système d’information. À court terme, l’objectif est que chacun ait accès aux informations dont il a besoin.
+Une des méthodes les plus connues traitant de l'analyse des risques SSI est la méthode EBIOS Risk Manager. Une des normes les plus connues traitant des systèmes de management de la sécurité de l'information (SMSI) est l’ISO/CEI 27001
+
+--- doc08_pNone_c0012 (doc08_authentification_forte.txt)
+e d'un code personnel dans un champ distinct ;
+soit par l'usage d'un dispositif d'authentification sécurisé tel qu'un générateur de code avec clavier, clé USB, lecteur de QR code, etc. en apportant le support et l'assistance nécessaire.
+Dans ses rapports 2022 et 2023, publiés en 2023 et 2024, l'Observatoire de la sécurité des moyens de paiements de la Banque de France rappelle que les banques doivent proposer à leur clientèle la liberté des moyens d'authentification et fournir « au moins une mét
+
+--- doc15_pNone_c0056 (doc15_logiciel_malveillant.txt)
+droit français. En effet, il est strictement illégal de détenir ou de partager un malware sans raison valable, comme la sécurité informatique ou la recherche scientifique.
+
+== Notes et références ==
+Cet article est principalement issu de l'article de viruslist.com
+
+== Voir aussi ==
+
+=== Articles connexes ===
+Criminalité informatique, Crimeware
+Fuite d'information
+Vulnérabilité (informatique)
+Logiciel espion
+Facticiel
+Regin (logiciel malveillant)
+Dieselgate
+Analyse des logiciels malveillants
+Inf
+
+########## C3 ##########
+
+--- doc01_pNone_c0001 (doc01_sécurité_des_systèmes_d_information.txt)
+ité est un enjeu majeur pour les entreprises. Elle n'est plus confinée uniquement au rôle de l’informaticien. Sa finalité à long terme est de maintenir la confiance des utilisateurs et des clients. La finalité à moyen terme est la cohérence de l’ensemble du système d’information. À court terme, l’objectif est que chacun ait accès aux informations dont il a besoin.
+Une des méthodes les plus connues traitant de l'analyse des risques SSI est la méthode EBIOS Risk Manager. Une des normes les plus co
+
+--- doc08_pNone_c0015 (doc08_authentification_forte.txt)
+e d'un code personnel dans un champ distinct ;
+soit par l'usage d'un dispositif d'authentification sécurisé tel qu'un générateur de code avec clavier, clé USB, lecteur de QR code, etc. en apportant le support et l'assistance nécessaire.
+Dans ses rapports 2022 et 2023, publiés en 2023 et 2024, l'Observatoire de la sécurité des moyens de paiements de la Banque de France rappelle que les banques doivent proposer à leur clientèle la liberté des moyens d'authentification et fournir « au moins une mét
+
+--- doc15_pNone_c0070 (doc15_logiciel_malveillant.txt)
+droit français. En effet, il est strictement illégal de détenir ou de partager un malware sans raison valable, comme la sécurité informatique ou la recherche scientifique.
+
+== Notes et références ==
+Cet article est principalement issu de l'article de viruslist.com
+
+== Voir aussi ==
+
+=== Articles connexes ===
+Criminalité informatique, Crimeware
+Fuite d'information
+Vulnérabilité (informatique)
+Logiciel espion
+Facticiel
+Regin (logiciel malveillant)
+Dieselgate
+Analyse des logiciels malveillants
+Inf
+
+########## C4 ##########
+
+--- doc01_pNone_c0001 (doc01_sécurité_des_systèmes_d_information.txt)
+traitant de l'analyse des risques SSI est la méthode EBIOS Risk Manager. Une des normes les plus connues traitant des systèmes de management de la sécurité de l'information (SMSI) est l’ISO/CEI 27001 (créée en 2005) qui insiste sur la triade disponibilité, intégrité et confidentialité, tout en imposant une démarche d'amélioration continue.
+
+== Histoire ==
+Les responsables de systèmes d'information se préoccupent depuis longtemps de sécuriser les données. Le cas le plus répandu, et sans aucun doute précurseur en matière de sécurité de l'information, reste la sécurisation de l'information stratégique et militaire. Le Department of Defense (DoD) des États-Unis est à l'origine du TCSEC, ouvrage de référence en la matière. De même, le principe de sécurité multi-niveau trouve ses origines dans les recherches de résolution des problèmes de sécurité de l'information militaire. La défense en profondeur, tout droit sorti d'une pratique militaire ancienne, et toujours d'actualité aujourd'hui (pr
+
+--- doc08_pNone_c0007 (doc08_authentification_forte.txt)
+t engagés à travers l'Observatoire de la sécurité des moyens de paiement (OSMP) à proposer plusieurs moyens pour s'authentifier en ligne, en particulier pour les personnes qui ne disposent pas d'un ordiphone, les banques doivent donc fournir une alternative à l'usage d'une application à leur clientèle.:
+
+soit par la saisie d'un code à usage unique reçu par SMS ou serveur vocal, en plus de la saisie d'un code personnel dans un champ distinct ;
+soit par l'usage d'un dispositif d'authentification sécurisé tel qu'un générateur de code avec clavier, clé USB, lecteur de QR code, etc. en apportant le support et l'assistance nécessaire.
+Dans ses rapports 2022 et 2023, publiés en 2023 et 2024, l'Observatoire de la sécurité des moyens de paiements de la Banque de France rappelle que les banques doivent proposer à leur clientèle la liberté des moyens d'authentification et fournir « au moins une méthode alternative et gratuite à l’application mobile sécurisée ».
+
+==== Impact sur la lutte contre la
+
+--- doc15_pNone_c0034 (doc15_logiciel_malveillant.txt)
+mettre en lumière les travaux des chercheurs travaillant dans le domaine de la sécurité de l’information et dans l’industrie en général. Cet événement vise aussi à rappeler l’importance d’être protégé dans un univers de plus en plus influencé par la technologie. La date du 3 novembre a été sélectionnée en l’honneur de Frederick Cohen et de Leonard Adleman. En effet, c’est le 3 novembre 1983 que Frederick Cohen, alors étudiant en ingénierie à l’Université de Californie du Sud, a présenté un prototype de programme malveillant dans le cadre d’un séminaire en informatique; programme que son professeur, Leonard Adleman, a par la suite baptisé comme virus informatique.
+
+== Détention et distribution ==
+La possession et la distribution de logiciel malveillant est très strictement encadrée dans le droit français. En effet, il est strictement illégal de détenir ou de partager un malware sans raison valable, comme la sécurité informatique ou la recherche scientifique.
+
+== Notes et références ==
+
+########## W1 ##########
+
+--- doc01_pNone_c0001 (doc01_sécurité_des_systèmes_d_information.txt)
+management du système d'information.
+La sécurité est un enjeu majeur pour les entreprises. Elle n'est plus confinée uniquement au rôle de l’informaticien. Sa finalité à long terme est de maintenir la confiance des utilisateurs et des clients. La finalité à moyen terme est la cohérence de l’ensemble du système d’information.
+
+--- doc08_pNone_c0021 (doc08_authentification_forte.txt)
+contrainte. Cela ne permet pas de lutter efficacement contre la fraude, et 20 % des ménages victimes de fraude ne sont pas remboursés par leur banque.
+En 2023, la justice française considère qu'en cas d'absence de mise en place d'un système d'authentification forte, comme un mot de passe et un
+
+--- doc15_pNone_c0086 (doc15_logiciel_malveillant.txt)
+(informatique)
+Logiciel espion
+Facticiel
+Regin (logiciel malveillant)
+Dieselgate
+Analyse des logiciels malveillants
+Infostealer
+Stegomalware
+
+=== Liens externes ===
+
+« «Virus informatiques : le ver de trop ?», La Méthodes scientifique, France Culture, 5 février 2020 », sur franceculture.fr, 5 février 2020
+« Les virus et autres maliciels », sur rlwpx.free.fr
+
+########## W2 ##########
+
+--- doc01_pNone_c0001 (doc01_sécurité_des_systèmes_d_information.txt)
+À court terme, l’objectif est que chacun ait accès aux informations dont il a besoin.
+Une des méthodes les plus connues traitant de l'analyse des risques SSI est la méthode EBIOS Risk Manager. Une des normes les plus connues traitant des systèmes de management de la sécurité de l'information (SMSI) est l’ISO/CEI 27001 (créée en 2005) qui insiste sur la triade disponibilité, intégrité et confidentialité, tout en imposant une démarche d'amélioration continue.
+
+== Histoire ==
+Les responsables de systèmes d'information se préoccupent depuis longtemps de sécuriser les données. Le cas le plus répandu, et sans aucun doute précurseur en matière
+
+--- doc08_pNone_c0011 (doc08_authentification_forte.txt)
+code secret reçu par SMS ou par serveur vocal, la clientèle doit être remboursée en cas d'usage frauduleux.
+En France, en 2024, la carte bancaire est le moyen de paiement préféré, et représente 64,6 % des transactions. La fraude à la carte de paiement s'élève alors à 0,053 %, le taux le plus bas jamais enregistré, principalement grâce aux mesures mises en place pour l'authentification par la DSP2.
+
+== Raison d'être de l'authentification forte ==
+Le mot de passe est actuellement le système le plus couramment utilisé pour authentifier un utilisateur. Il n’offre plus le niveau de sécurité requis pour
+
+--- doc15_pNone_c0042 (doc15_logiciel_malveillant.txt)
+présenté un prototype de programme malveillant dans le cadre d’un séminaire en informatique; programme que son professeur, Leonard Adleman, a par la suite baptisé comme virus informatique.
+
+== Détention et distribution ==
+La possession et la distribution de logiciel malveillant est très strictement encadrée dans le droit français. En effet, il est strictement illégal de détenir ou de partager un malware sans raison valable, comme la sécurité informatique ou la recherche scientifique.
+
+== Notes et références ==
+Cet article est principalement issu de l'article de viruslist.com
+
+== Voir aussi ==
+
+=== Articles connexes ===
+Criminalité informatique, Crimeware
+Fuite d'information
+Vulnérabilité
+
+########## W3 ##########
+
+--- doc01_pNone_c0001 (doc01_sécurité_des_systèmes_d_information.txt)
+la confiance des utilisateurs et des clients. La finalité à moyen terme est la cohérence de l’ensemble du système d’information. À court terme, l’objectif est que chacun ait accès aux informations dont il a besoin.
+Une des méthodes les plus connues traitant de l'analyse des risques SSI est la méthode EBIOS Risk Manager. Une des normes les plus connues traitant des systèmes de management de la sécurité de l'information (SMSI) est l’ISO/CEI 27001 (créée en 2005) qui insiste sur la triade disponibilité, intégrité et confidentialité, tout en imposant une démarche d'amélioration continue.
+
+== Histoire ==
+Les responsables de systèmes d'information
+
+--- doc08_pNone_c0013 (doc08_authentification_forte.txt)
+nécessiter que l'entrée d'un code reçu par SMS sans autre contrainte. Cela ne permet pas de lutter efficacement contre la fraude, et 20 % des ménages victimes de fraude ne sont pas remboursés par leur banque.
+En 2023, la justice française considère qu'en cas d'absence de mise en place d'un système d'authentification forte, comme un mot de passe et un code secret reçu par SMS ou par serveur vocal, la clientèle doit être remboursée en cas d'usage frauduleux.
+En France, en 2024, la carte bancaire est le moyen de paiement préféré, et représente 64,6 % des transactions. La fraude à
+
+--- doc15_pNone_c0053 (doc15_logiciel_malveillant.txt)
+est très strictement encadrée dans le droit français. En effet, il est strictement illégal de détenir ou de partager un malware sans raison valable, comme la sécurité informatique ou la recherche scientifique.
+
+== Notes et références ==
+Cet article est principalement issu de l'article de viruslist.com
+
+== Voir aussi ==
+
+=== Articles connexes ===
+Criminalité informatique, Crimeware
+Fuite d'information
+Vulnérabilité (informatique)
+Logiciel espion
+Facticiel
+Regin (logiciel malveillant)
+Dieselgate
+Analyse des logiciels malveillants
+Infostealer
+Stegomalware
+
+=== Liens externes ===
+
+« «Virus informatiques : le ver de trop ?», La Méthodes scientifique, France Culture, 5 février 2020 », sur franceculture.fr, 5 février
+
+########## W4 ##########
+
+--- doc01_pNone_c0001 (doc01_sécurité_des_systèmes_d_information.txt)
+triade disponibilité, intégrité et confidentialité, tout en imposant une démarche d'amélioration continue.
+
+== Histoire ==
+Les responsables de systèmes d'information se préoccupent depuis longtemps de sécuriser les données. Le cas le plus répandu, et sans aucun doute précurseur en matière de sécurité de l'information, reste la sécurisation de l'information stratégique et militaire. Le Department of Defense (DoD) des États-Unis est à l'origine du TCSEC, ouvrage de référence en la matière. De même, le principe de sécurité multi-niveau trouve ses origines dans les recherches de résolution des problèmes de sécurité de l'information militaire. La défense en profondeur, tout droit sorti d'une pratique militaire ancienne, et toujours d'actualité aujourd'hui (principe promu par l'ANSSI dès 2001). Cette pratique consiste à sécuriser chaque sous-ensemble d'un système.
+Les conséquences d'une mauvaise sécurisation peuvent concerner les organisations, mais aussi la vie privée d'une ou plusieurs personnes, notamment par la diffusion d'informations confidentielles comme leurs coordonnées bancaires, leurs situations patrimoniales, leurs codes confidentiels, etc. De manière générale, la préservation des données relatives aux personnes fait l'objet d'obligations légales régies par la loi Informatique et Libertés. Plus récemment le Parlement européen et le Conseil de l’Union européenne ont adopté en juillet 2016 la directive Network and Information Security
+
+--- doc08_pNone_c0006 (doc08_authentification_forte.txt)
+2023 et 2024, l'Observatoire de la sécurité des moyens de paiements de la Banque de France rappelle que les banques doivent proposer à leur clientèle la liberté des moyens d'authentification et fournir « au moins une méthode alternative et gratuite à l’application mobile sécurisée ».
+
+==== Impact sur la lutte contre la fraude ====
+En 2019, les banques françaises n'ont pas mis en place l'authentification forte préconisée par la DSP2 adoptée en 2015, elles se limitent encore parfois à ne nécessiter que l'entrée d'un code reçu par SMS sans autre contrainte. Cela ne permet pas de lutter efficacement contre la fraude, et 20 % des ménages victimes de fraude ne sont pas remboursés par leur banque.
+En 2023, la justice française considère qu'en cas d'absence de mise en place d'un système d'authentification forte, comme un mot de passe et un code secret reçu par SMS ou par serveur vocal, la clientèle doit être remboursée en cas d'usage frauduleux.
+En France, en 2024, la carte bancaire est le moyen de paiement préféré, et représente 64,6 % des transactions. La fraude à la carte de paiement s'élève alors à 0,053 %, le taux le plus bas jamais enregistré, principalement grâce aux mesures
+
+--- doc15_pNone_c0026 (doc15_logiciel_malveillant.txt)
+la technologie. La date du 3 novembre a été sélectionnée en l’honneur de Frederick Cohen et de Leonard Adleman. En effet, c’est le 3 novembre 1983 que Frederick Cohen, alors étudiant en ingénierie à l’Université de Californie du Sud, a présenté un prototype de programme malveillant dans le cadre d’un séminaire en informatique; programme que son professeur, Leonard Adleman, a par la suite baptisé comme virus informatique.
+
+== Détention et distribution ==
+La possession et la distribution de logiciel malveillant est très strictement encadrée dans le droit français. En effet, il est strictement illégal de détenir ou de partager un malware sans raison valable, comme la sécurité informatique ou la recherche scientifique.
+
+== Notes et références ==
+Cet article est principalement issu de l'article de viruslist.com
+
+== Voir aussi ==
+
+=== Articles connexes ===
+Criminalité informatique, Crimeware
+Fuite d'information
+Vulnérabilité (informatique)
+Logiciel espion
+Facticiel
+Regin (logiciel malveillant)
+Dieselgate
+Analyse des logiciels malveillants
+Infostealer
+Stegomalware
+
+=== Liens externes ===
+
+« «Virus informatiques : le ver de trop ?», La Méthodes scientifique, France Culture, 5 février 2020 », sur franceculture.fr, 5 février 2020
+« Les virus et autres maliciels », sur rlwpx.free.fr
+(en) Malwares Complaints : site de lutte contre les auteurs
+
+########## S1 ##########
+
+--- doc01_pNone_c0001 (doc01_sécurité_des_systèmes_d_information.txt)
+Elle n'est plus confinée uniquement au rôle de l’informaticien. Sa finalité à long terme est de maintenir la confiance des utilisateurs et des clients. La finalité à moyen terme est la cohérence de l’ensemble du système d’information.
+
+--- doc08_pNone_c0031 (doc08_authentification_forte.txt)
+authentifieur fondé sur le temps. Ces authentifieurs utilisent, en plus du secret partagé, un dénominateur commun qui est le temps. Chaque partie est synchronisée sur le temps universel coordonné (UTC).
+
+--- doc15_pNone_c0079 (doc15_logiciel_malveillant.txt)
+« «Virus informatiques : le ver de trop ?», La Méthodes scientifique, France Culture, 5 février 2020 », sur franceculture.fr, 5 février 2020
+« Les virus et autres maliciels », sur rlwpx.free.fr
+(en) Malwares Complaints : site de lutte contre les auteurs de logiciels malveillants (en anglais).
+
+########## S2 ##########
+
+--- doc01_pNone_c0001 (doc01_sécurité_des_systèmes_d_information.txt)
+La finalité à moyen terme est la cohérence de l’ensemble du système d’information. À court terme, l’objectif est que chacun ait accès aux informations dont il a besoin.
+Une des méthodes les plus connues traitant de l'analyse des risques SSI est la méthode EBIOS Risk Manager. Une des normes les plus connues traitant des systèmes de management de la sécurité de l'information (SMSI) est l’ISO/CEI 27001 (créée en 2005) qui insiste sur la triade disponibilité, intégrité et confidentialité, tout en imposant une démarche d'amélioration continue.
+
+== Histoire ==
+
+--- doc08_pNone_c0018 (doc08_authentification_forte.txt)
+Pour atteindre une authentification forte, en plus du secret partagé, un deuxième dénominateur commun doit être introduit dans le serveur d'authentification. Ce dénominateur est synchrone ou asynchrone :
+
+authentifieurs synchrones :
+authentifieur fondé sur le temps. Ces authentifieurs utilisent, en plus du secret partagé, un dénominateur commun qui est le temps.
+
+--- doc15_pNone_c0047 (doc15_logiciel_malveillant.txt)
+Stegomalware
+
+=== Liens externes ===
+
+« «Virus informatiques : le ver de trop ?», La Méthodes scientifique, France Culture, 5 février 2020 », sur franceculture.fr, 5 février 2020
+« Les virus et autres maliciels », sur rlwpx.free.fr
+(en) Malwares Complaints : site de lutte contre les auteurs de logiciels malveillants (en anglais).
+
+########## S3 ##########
+
+--- doc01_pNone_c0001 (doc01_sécurité_des_systèmes_d_information.txt)
+Sa finalité à long terme est de maintenir la confiance des utilisateurs et des clients. La finalité à moyen terme est la cohérence de l’ensemble du système d’information. À court terme, l’objectif est que chacun ait accès aux informations dont il a besoin.
+Une des méthodes les plus connues traitant de l'analyse des risques SSI est la méthode EBIOS Risk Manager. Une des normes les plus connues traitant des systèmes de management de la sécurité de l'information (SMSI) est l’ISO/CEI 27001 (créée en 2005) qui insiste sur la triade disponibilité, intégrité et confidentialité, tout en imposant une démarche d'amélioration continue.
+
+--- doc08_pNone_c0023 (doc08_authentification_forte.txt)
+authentifieurs synchrones :
+authentifieur fondé sur le temps. Ces authentifieurs utilisent, en plus du secret partagé, un dénominateur commun qui est le temps. Chaque partie est synchronisée sur le temps universel coordonné (UTC). On utilise alors un code PIN comme deuxième facteur d'authentification.
+
+--- doc15_pNone_c0058 (doc15_logiciel_malveillant.txt)
+Dieselgate
+Analyse des logiciels malveillants
+Infostealer
+Stegomalware
+
+=== Liens externes ===
+
+########## S4 ##########
+
+--- doc01_pNone_c0001 (doc01_sécurité_des_systèmes_d_information.txt)
+À court terme, l’objectif est que chacun ait accès aux informations dont il a besoin.
+Une des méthodes les plus connues traitant de l'analyse des risques SSI est la méthode EBIOS Risk Manager. Une des normes les plus connues traitant des systèmes de management de la sécurité de l'information (SMSI) est l’ISO/CEI 27001 (créée en 2005) qui insiste sur la triade disponibilité, intégrité et confidentialité, tout en imposant une démarche d'amélioration continue.
+
+== Histoire ==
+Les responsables de systèmes d'information se préoccupent depuis longtemps de sécuriser les données. Le cas le plus répandu, et sans aucun doute précurseur en matière de sécurité de l'information, reste la sécurisation de l'information stratégique et militaire. Le Department of Defense (DoD) des États-Unis est à l'origine du TCSEC, ouvrage de référence en la matière. De même, le principe de sécurité multi-niveau trouve ses origines dans les recherches de résolution des problèmes de sécurité de l'information militaire.
+
+--- doc08_pNone_c0015 (doc08_authentification_forte.txt)
+Pour atteindre une authentification forte, en plus du secret partagé, un deuxième dénominateur commun doit être introduit dans le serveur d'authentification. Ce dénominateur est synchrone ou asynchrone :
+
+authentifieurs synchrones :
+authentifieur fondé sur le temps. Ces authentifieurs utilisent, en plus du secret partagé, un dénominateur commun qui est le temps. Chaque partie est synchronisée sur le temps universel coordonné (UTC). On utilise alors un code PIN comme deuxième facteur d'authentification. Ces authentifieurs sont définis comme une technologie dite synchrone.
+
+--- doc15_pNone_c0038 (doc15_logiciel_malveillant.txt)
+Vulnérabilité (informatique)
+Logiciel espion
+Facticiel
+Regin (logiciel malveillant)
+Dieselgate
+Analyse des logiciels malveillants
+Infostealer
+Stegomalware
+
+########## P1 ##########
+
+--- doc01_pNone_c0001 (doc01_sécurité_des_systèmes_d_information.txt)
+Une des méthodes les plus connues traitant de l'analyse des risques SSI est la méthode EBIOS Risk Manager. Une des normes les plus connues traitant des systèmes de management de la sécurité de l'information (SMSI) est l’ISO/CEI 27001 (créée en 2005) qui insiste sur la triade disponibilité, intégrité et confidentialité, tout en imposant une démarche d'amélioration continue.
+
+--- doc08_pNone_c0003 (doc08_authentification_forte.txt)
+Le principe de l'authentification forte est d'utiliser au moins deux facteurs de nature distincte afin de rendre la tâche plus compliquée à un éventuel attaquant.
+Les facteurs d'authentification sont classiquement présentés comme suit :
+facteur mémoriel ; ce que l'entité connaît (un mot de passe, un code confidentiel, une phrase secrète, etc.) ;
+facteur matériel ; ce que l'entité détient (un mobile multifonction, une carte magnétique, une radio-identification, une clé USB, un assistant personnel numérique, une carte à puce, etc.), c'est-à-dire un élément physique appelé jeton d'authentification, « authentifieur » ou « token » ;
+ce que l'entité
+est ; facteur corporel (soit pour une personne physique, une empreinte digitale, une empreinte rétinienne, la structure de sa main, la structure osseuse de son visage ou tout autre élément biométrique) ;
+
+--- doc15_pNone_c0037 (doc15_logiciel_malveillant.txt)
+== Détention et distribution ==
+La possession et la distribution de logiciel malveillant est très strictement encadrée dans le droit français. En effet, il est strictement illégal de détenir ou de partager un malware sans raison valable, comme la sécurité informatique ou la recherche scientifique.
+== Notes et références ==
+Cet article est principalement issu de l'article de viruslist.com
+== Voir aussi ==
+=== Articles connexes ===
+Criminalité informatique, Crimeware
+Fuite d'information
+Vulnérabilité (informatique)
+Logiciel espion
+Facticiel
+Regin (logiciel malveillant)
+Dieselgate
+Analyse des logiciels malveillants
+Infostealer
+Stegomalware
+=== Liens externes ===
+« «Virus informatiques : le ver de trop ?», La Méthodes scientifique, France Culture, 5 février 2020 », sur franceculture.fr, 5 février 2020
+« Les virus et autres maliciels », sur rlwpx.free.fr
+(en) Malwares Complaints : site de lutte contre les auteurs de logiciels malveillants (en anglais).
