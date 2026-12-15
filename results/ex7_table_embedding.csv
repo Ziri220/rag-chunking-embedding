@@ -1,0 +1,4 @@
+Embedding,Precision@5,Recall@5,MRR,Temps moyen (ms)
+MiniLM,0.48,0.7917,0.7458,0.6
+Multilingual-E5,0.52,0.875,0.7917,1.07
+BGE-M3,0.53,0.875,0.7683,1.97
