@@ -1,0 +1,25 @@
+[
+ {"id":"q01","category":"definition","question":"Qu'est-ce qu'un pare-feu en informatique ?","evidence":[{"doc_id":"doc05","keywords":["filtr","trafic"]}]},
+ {"id":"q02","category":"definition","question":"Qu'est-ce que l'hameçonnage ?","evidence":[{"doc_id":"doc06","keywords":["usurp","frauduleu"]}]},
+ {"id":"q03","category":"definition","question":"Qu'est-ce qu'un rançongiciel ?","evidence":[{"doc_id":"doc07","keywords":["otage","chiffr"]}]},
+ {"id":"q04","category":"definition","question":"Qu'est-ce qu'une fonction de hachage cryptographique ?","evidence":[{"doc_id":"doc04","keywords":["empreinte","taille fixe"]}]},
+ {"id":"q05","category":"definition","question":"Qu'est-ce qu'une injection SQL ?","evidence":[{"doc_id":"doc14","keywords":["requete","vulnerabilit"]}]},
+
+ {"id":"q06","category":"mecanisme","question":"Comment fonctionne le chiffrement asymétrique avec clé publique et clé privée ?","evidence":[{"doc_id":"doc03","keywords":["cle publique","cle privee"]}]},
+ {"id":"q07","category":"mecanisme","question":"Comment une attaque par déni de service distribué sature-t-elle un serveur ?","evidence":[{"doc_id":"doc13","keywords":["ddos","botnet","sature","distribu"]}]},
+ {"id":"q08","category":"mecanisme","question":"Comment le protocole TLS établit-il une connexion sécurisée ?","evidence":[{"doc_id":"doc10","keywords":["poignee de main","handshake","negociation"]}]},
+ {"id":"q09","category":"mecanisme","question":"Comment un système de détection d'intrusion repère-t-il une attaque ?","evidence":[{"doc_id":"doc12","keywords":["signature","anomalie","comportement"]}]},
+ {"id":"q10","category":"mecanisme","question":"Comment un VPN protège-t-il les communications ?","evidence":[{"doc_id":"doc11","keywords":["tunnel","chiffr"]}]},
+
+ {"id":"q11","category":"precis","question":"Quels sont les types de systèmes de détection d'intrusion (réseau, hôte) ?","evidence":[{"doc_id":"doc12","keywords":["nids","hids","hote"]}]},
+ {"id":"q12","category":"precis","question":"Quels algorithmes de hachage courants existent (MD5, SHA-1, SHA-256) ?","evidence":[{"doc_id":"doc04","keywords":["md5","sha-1","sha-256","sha-2"]}]},
+ {"id":"q13","category":"precis","question":"Quel est le rôle d'une autorité de certification dans une PKI ?","evidence":[{"doc_id":"doc09","keywords":["autorite de certification","certificat"]}]},
+ {"id":"q14","category":"precis","question":"Quels sont les facteurs d'authentification forte ?","evidence":[{"doc_id":"doc08","keywords":["possession","connaissance","inherence","biometri"]}]},
+ {"id":"q15","category":"precis","question":"Quels sont les types de logiciels malveillants (virus, ver, cheval de Troie) ?","evidence":[{"doc_id":"doc15","keywords":["cheval de troie","espiogiciel","ver informatique"]}]},
+
+ {"id":"q16","category":"multi","question":"Comment la cryptographie asymétrique et les certificats permettent-ils d'authentifier un site web via TLS ?","evidence":[{"doc_id":"doc03","keywords":["cle publique"]},{"doc_id":"doc09","keywords":["certificat"]},{"doc_id":"doc10","keywords":["certificat"]}]},
+ {"id":"q17","category":"multi","question":"Quels moyens (pare-feu, détection d'intrusion) aident à se protéger d'un déni de service ?","evidence":[{"doc_id":"doc05","keywords":["filtr"]},{"doc_id":"doc12","keywords":["detection"]},{"doc_id":"doc13","keywords":["attenu","protection","parade"]}]},
+ {"id":"q18","category":"multi","question":"Quel lien entre hameçonnage et rançongiciel, et comment l'authentification forte réduit-elle le risque ?","evidence":[{"doc_id":"doc06","keywords":["courriel","courrier","message"]},{"doc_id":"doc07","keywords":["hameconnage","piece jointe","courriel"]},{"doc_id":"doc08","keywords":["mot de passe"]}]},
+ {"id":"q19","category":"multi","question":"Comment le hachage et la cryptographie asymétrique se combinent-ils pour la signature numérique ?","evidence":[{"doc_id":"doc04","keywords":["signature"]},{"doc_id":"doc03","keywords":["signature"]}]},
+ {"id":"q20","category":"multi","question":"Quelles menaces (injection SQL, logiciels malveillants) la sécurité des SI doit-elle prévenir ?","evidence":[{"doc_id":"doc01","keywords":["menace","vulnerabilit"]},{"doc_id":"doc14","keywords":["injection"]},{"doc_id":"doc15","keywords":["malveillant"]}]}
+]
