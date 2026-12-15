@@ -1,0 +1,5 @@
+Chunking,Precision@5,Recall@5,MRR,Nb. chunks
+Character-based,0.53,0.8167,0.7167,749
+Word-based,0.47,0.7,0.6975,575
+Sentence-based,0.48,0.7,0.6833,662
+Paragraph-based,0.48,0.7917,0.7458,379
