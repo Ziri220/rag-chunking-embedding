@@ -1,0 +1,13 @@
+id,chunking,embedding,precision@5,recall@5,mrr,n_chunks
+E01,Character-based,MiniLM,0.53,0.817,0.717,749
+E04,Word-based,MiniLM,0.47,0.7,0.698,575
+E07,Sentence-based,MiniLM,0.48,0.7,0.683,662
+E10,Paragraph-based,MiniLM,0.48,0.792,0.746,379
+E02,Character-based,Multilingual-E5,0.48,0.767,0.792,749
+E05,Word-based,Multilingual-E5,0.49,0.8,0.735,575
+E08,Sentence-based,Multilingual-E5,0.46,0.842,0.748,662
+E11,Paragraph-based,Multilingual-E5,0.52,0.875,0.792,379
+E03,Character-based,BGE-M3,0.48,0.808,0.718,749
+E06,Word-based,BGE-M3,0.52,0.842,0.733,575
+E09,Sentence-based,BGE-M3,0.49,0.875,0.748,662
+E12,Paragraph-based,BGE-M3,0.53,0.875,0.768,379

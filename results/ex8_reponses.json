@@ -1,0 +1,1042 @@
+[
+ {
+  "question": "Qu'est-ce qu'un pare-feu en informatique ?",
+  "reponse": "Un pare-feu en informatique est un logiciel et/ou matériel utilisé pour surveiller et contrôler les communications entre différents appareils sur un réseau, afin de protéger les ressources du réseau contre les menaces externes. Il établit une barrière de sécurité pour bloquer les connexions non autorisées et prévenir les attaques.",
+  "sources": [
+   "[1] doc05_pare_feu_informatique.txt (score 0.911)",
+   "[2] doc05_pare_feu_informatique.txt (score 0.898)",
+   "[3] doc05_pare_feu_informatique.txt (score 0.879)"
+  ],
+  "config": "E11",
+  "qid": "q01",
+  "categorie": "definition",
+  "passages": [
+   {
+    "chunk_id": "doc05_pNone_c0000",
+    "texte": "Un pare-feu (de l'anglais firewall) est un logiciel et/ou matériel permettant de faire respecter la politique de sécurité de réseaux, celle-ci définissant quels sont les types de communications autorisés sur un réseau informatique. Il surveille et contrôle les applications et les flux de données (paquets).\n== Terminologie ==\nUn pare-feu est parfois appelé coupe-feu, garde-barrière, barrière de sécurité, ou encore firewall. Traduction littérale : pare-feu.\nDans un environnement Unix BSD (Berkeley Software Distribution), le pare-feu par défaut est Packet Filter (ou PF), issu d'OpenBSD (successeur d'IPFilter depuis la version 3.0 d'OpenBSD).\n== Origine du terme ==\nSelon le contexte, le terme peut revêtir différentes significations :\ndans le domaine de la lutte contre les incendies de forêt, il se réfère aux allées pare-feu destinées à contenir l'extension des feux de forêts ;"
+   },
+   {
+    "chunk_id": "doc05_pNone_c0001",
+    "texte": "au théâtre, le déclenchement d'un mécanisme pare-feu (ou coupe-feu) permet d'éviter la propagation du feu de la salle vers la scène ;\ndans le domaine de l'architecture, il fait référence aux portes coupe-feu ou à tout autre dispositif constructif destiné à contenir l'extension d'un incendie ;\nen informatique, l'usage du terme pare-feu est donc métaphorique. Il représente un mur virtuel qui bloque tout ce qui tente d'entrer avec l'intention malveillante de nuire dans une machine ou un réseau (particulièrement les virus informatiques). Il établit une barrière de protection contre les intrusions et les contaminations venant de l’extérieur.\n== Fonctionnement général ==\nLe pare-feu est jusqu'à ces dernières années considéré comme une des pierres angulaires de la sécurité d'un réseau informatique. Il permet d'appliquer une politique d'accès aux ressources réseau (serveurs)."
+   },
+   {
+    "chunk_id": "doc05_pNone_c0003",
+    "texte": "les données elles-mêmes (taille, correspondance à un motif, etc.) ;\nles utilisateurs pour les plus récents.\nUn pare-feu fait souvent office de routeur et permet ainsi d'isoler le réseau en plusieurs zones de sécurité appelées zones démilitarisées ou DMZ. Ces zones sont séparées suivant le niveau de confiance qu'on leur porte.\nEnfin, le pare-feu est également souvent situé à l'extrémité de tunnel IPsec ou TLS. L'intégration du filtrage de flux et de la gestion du tunnel est en effet nécessaire pour pouvoir à la fois protéger le trafic en confidentialité et intégrité et filtrer ce qui passe dans le tunnel. C'est le cas notamment de plusieurs produits du commerce nommés dans la liste ci-dessous.\n== Catégories de pare-feux ==\nLes pare-feux sont un des plus vieux équipements de sécurité informatique et, en tant que tel, ont subi de nombreuses évolutions. Suivant la génération du pare-feu ou son rôle précis, on peut les classer en différentes catégories."
+   }
+  ]
+ },
+ {
+  "question": "Qu'est-ce que l'hameçonnage ?",
+  "reponse": "L'hameçonnage, également appelé filoutage ou phishing, est une technique utilisée par des fraudeurs pour obtenir des informations personnelles des individus, principalement via des communications électroniques. Il implique la création d'une interface similaire à celle d'un service réel, permettant aux fraudeurs de capturer ces informations sans que la personne ne s'en rende compte. Cette méthode est particulièrement efficace car elle trompe les victimes en leur faisant croire qu'ils interagissent avec un service officiel, ce qui les incite à partager leurs informations sensibles.",
+  "sources": [
+   "[1] doc06_hameçonnage.txt (score 0.888)",
+   "[2] doc06_hameçonnage.txt (score 0.865)",
+   "[3] doc06_hameçonnage.txt (score 0.859)"
+  ],
+  "config": "E11",
+  "qid": "q02",
+  "categorie": "definition",
+  "passages": [
+   {
+    "chunk_id": "doc06_pNone_c0000",
+    "texte": "L'hameçonnage, filoutage ou phishing ([ˈfɪʃɪŋ] ) est une technique utilisée par des fraudeurs pour pouvoir obtenir des renseignements personnels dans le but d'usurper une identité. La technique consiste à faire croire à la victime qu'elle s'adresse à un tiers de confiance — banque, administration, entreprise… — afin de lui soutirer des renseignements personnels : mot de passe, numéro de carte de crédit, numéro ou photocopie de la carte d'identité, date de naissance… En effet, le plus souvent, une copie exacte d'un site web est réalisée dans l'optique de faire croire à la victime qu'elle se trouve sur le site web officiel où elle pensait se connecter. La victime va ainsi saisir ses codes personnels qui seront récupérés par celui qui a créé le faux site, il aura ainsi accès aux données personnelles de la victime et pourra dérober tout ce que la victime possède sur ce site."
+   },
+   {
+    "chunk_id": "doc06_pNone_c0001",
+    "texte": "L'attaque peut aussi être réalisée par courrier électronique ou autres moyens électroniques comme un message sur un réseau social mobile. Lorsque cette technique utilise les SMS pour obtenir des renseignements personnels, elle s'appelle SMiShing.\n== Terminologie ==\n« Hameçonnage » est un néologisme québécois créé en avril 2004 par l'Office québécois de la langue française. En France, la Commission générale de terminologie et de néologie a choisi « filoutage » en 2006, tout en précisant que le terme « hameçonnage » était aussi en usage. « Hameçonnage » remplace ensuite « filoutage » dans le Journal officiel du 14 septembre 2021."
+   },
+   {
+    "chunk_id": "doc06_pNone_c0003",
+    "texte": "== Internet ==\nLes criminels informatiques utilisent généralement l'hameçonnage pour voler de l'argent ou des données personnelles qui peuvent être revendues au marché noir. Les cibles les plus courantes sont les services bancaires en ligne, les fournisseurs d'accès à internet, les sites de ventes aux enchères tels qu'eBay, et le système de paiement Paypal. Les adeptes de l'hameçonnage envoient habituellement des courriels à un grand nombre de victimes."
+   }
+  ]
+ },
+ {
+  "question": "Qu'est-ce qu'un rançongiciel ?",
+  "reponse": "Un rançongiciel est un logiciel malveillant qui prend en otage des données personnelles, notamment des fichiers de l'utilisateur sur son disque dur, en les chiffrant. Il demande alors à son propriétaire d'envoyer de l'argent en échange de la clé qui permettrait de les déchiffrer. Ces attaques peuvent également bloquer l'accès à la machine jusqu'à ce que la rançon soit payée.",
+  "sources": [
+   "[1] doc07_rançongiciel.txt (score 0.896)",
+   "[2] doc07_rançongiciel.txt (score 0.852)",
+   "[3] doc07_rançongiciel.txt (score 0.843)"
+  ],
+  "config": "E11",
+  "qid": "q03",
+  "categorie": "definition",
+  "passages": [
+   {
+    "chunk_id": "doc07_pNone_c0000",
+    "texte": "Un rançongiciel (de l'anglais ransomware [ˈɹænsəmwɛɚ]), logiciel rançonneur, logiciel de rançon ou logiciel d'extorsion, est un logiciel malveillant qui prend en otage des données personnelles. Pour ce faire, un rançongiciel chiffre des données personnelles puis demande à leur propriétaire d'envoyer de l'argent en échange de la clé qui permettra de les déchiffrer.\nUn rançongiciel peut aussi bloquer l'accès de tout utilisateur à une machine jusqu'à ce qu'une clé ou un outil de débridage soit envoyé à la victime en échange d'une somme d'argent. Les modèles modernes de rançongiciels sont apparus en Russie initialement, mais on constate que le nombre d'attaques de ce type a grandement augmenté dans d'autres pays, entre autres l'Australie, l'Allemagne, les États-Unis."
+   },
+   {
+    "chunk_id": "doc07_pNone_c0002",
+    "texte": "== Mode opératoire ==\nUn rançongiciel se propage généralement de la même manière qu'un cheval de Troie (Trojan horse en anglais) : il s'insinue dans le système par exemple par le biais d'un Web Exploit ou d'une campagne de courriels malveillants. Il exécute ensuite une charge active (payload), par exemple un exécutable qui va chiffrer les fichiers de l'utilisateur sur son disque dur. Des rançongiciels plus sophistiqués utilisent des algorithmes de cryptographie hybride sur les données de la victime, avec une clé symétrique aléatoire et une clé publique fixe. Ainsi, l'auteur du logiciel malveillant est le seul qui connaisse la clé privée qui permette de déchiffrer les documents."
+   },
+   {
+    "chunk_id": "doc07_pNone_c0009",
+    "texte": "En mars 2016 sévit KeRanger, le premier rançongiciel visant les systèmes MacOSX. Ce dernier était proposé à l'installation à travers un faux popup de mise à jour du logiciel Transmission. Le certificat du développeur a été révoqué pour limiter la contagion.\n==== CryptoLocker ====\nC'est un logiciel qui tourne sous Windows et Android. Ce type de rançongiciel se diffuse principalement via des courriels infectés, déguisés en factures UPS, FedEx ou de banques américaines. Une fois activé, il chiffre les données personnelles de l'utilisateur via une clé RSA secrète – stockée sur des serveurs pirates – et demande une rançon (payable en bitcoins ou par des services externes comme GreenDot ou MoneyPack) pour les rendre à nouveau accessibles. Le message d'alerte s'accompagne d'un compte à rebours de 72 ou 100 heures qui menace de supprimer les données si la rançon n'est pas payée. Une fois arrivé à zéro, il augmente en réalité fortement le montant de cette dernière."
+   }
+  ]
+ },
+ {
+  "question": "Qu'est-ce qu'une fonction de hachage cryptographique ?",
+  "reponse": "Une fonction de hachage cryptographique est une fonction qui convertit un grand ensemble en un plus petit ensemble, l'empreinte, et elle est pratiquement impossible à inverser. Elle est essentielle car elle permet de vérifier l'intégrité d'un message rapidement. Les fonctions de hachage cryptographiques sont à sens unique, signifiant qu'il est difficile de retrouver l'entrée à partir de sa sortie. Elles sont couramment utilisées pour sécuriser des données et sont spécialement conçues pour résister aux attaques quantiques.",
+  "sources": [
+   "[1] doc04_fonction_de_hachage_cryptographique.txt (score 0.913)",
+   "[2] doc04_fonction_de_hachage_cryptographique.txt (score 0.903)",
+   "[3] doc02_cryptographie.txt (score 0.901)"
+  ],
+  "config": "E11",
+  "qid": "q04",
+  "categorie": "definition",
+  "passages": [
+   {
+    "chunk_id": "doc04_pNone_c0000",
+    "texte": "Une fonction de hachage cryptographique est une fonction de hachage qui, à une donnée de taille arbitraire, associe une image de taille fixe, et dont une propriété essentielle est qu'elle est pratiquement impossible à inverser, c'est-à-dire que si l'image d'une donnée par la fonction se calcule très efficacement, le calcul inverse d'une donnée d'entrée ayant pour image une certaine valeur se révèle impossible sur le plan pratique. Pour cette raison, on dit d'une telle fonction qu'elle est à sens unique.\nEn raison de leur ubiquité, ces fonctions à sens unique ont été appelées les chevaux de trait de la cryptographie moderne. La donnée d'entrée de ces fonctions est souvent appelée message ; la valeur de sortie est souvent appelée valeur de hachage, empreinte numérique, empreinte, ou encore haché (en anglais, message digest ou digest, hash).\nUne fonction de hachage cryptographique idéale possède les six propriétés suivantes :"
+   },
+   {
+    "chunk_id": "doc04_pNone_c0019",
+    "texte": "L'une des principales applications d'une fonction de hachage est de permettre la consultation rapide d'un élément dans une table de hachage. Étant des fonctions de hachage d'un genre particulier, les fonctions de hachage cryptographiques se prêtent aussi à cette utilisation. Cependant, en comparaison avec les fonctions de hachage standards, les fonctions de hachage cryptographiques sont beaucoup plus coûteuses en calcul. Pour cette raison, elles sont utilisées seulement dans des contextes où il est nécessaire de se protéger contre les risques de falsification (la création de données avec la même valeur de hachage que les données attendues) par des participants potentiellement malveillants."
+   },
+   {
+    "chunk_id": "doc02_pNone_c0021",
+    "texte": "La plupart des algorithmes de cryptographie asymétrique sont vulnérables à des attaques utilisant un calculateur quantique, à cause de l'algorithme de Shor. La branche de la cryptographie visant à garantir la sécurité en présence d'un tel adversaire est la cryptographie post-quantique.\n=== Fonctions de hachage ===\nUne fonction de hachage est une fonction qui convertit un grand ensemble en un plus petit ensemble, l'empreinte. Il est impossible de la déchiffrer pour revenir à l'ensemble d'origine, ce n'est donc pas une technique de chiffrement.\nQuelques fonctions de hachage très utilisées :\nMD5 ;\nSHA-1 ;\nSHA-256 ;\net d'autres ; voir cette liste plus complète d'algorithmes de hachage.\nL'empreinte d'un message ne dépasse généralement pas 256 bits (maximum 512 bits pour SHA-512) et permet de vérifier son intégrité.\n== Communauté ==\nProjet NESSIE\nAdvanced Encryption Standard process"
+   }
+  ]
+ },
+ {
+  "question": "Qu'est-ce qu'une injection SQL ?",
+  "reponse": "Une injection SQL, également appelée injection SQL ou injection SQLi, est un type spécifique d'attaque exploitant des failles de sécurité dans les applications web qui interagissent avec des bases de données. Elle consiste à insérer du code SQL dans une requête SQL pour manipuler ou compromettre la base de données.",
+  "sources": [
+   "[1] doc14_injection_sql.txt (score 0.907)",
+   "[2] doc14_injection_sql.txt (score 0.865)",
+   "[3] doc14_injection_sql.txt (score 0.862)"
+  ],
+  "config": "E11",
+  "qid": "q05",
+  "categorie": "definition",
+  "passages": [
+   {
+    "chunk_id": "doc14_pNone_c0000",
+    "texte": "La faille SQLi, abréviation de SQL Injection, soit injection SQL en français, est un groupe de méthodes d'exploitation de faille de sécurité d'une application interagissant avec une base de données. Elle permet d'injecter dans la requête SQL en cours un morceau de requête non prévu par le système et pouvant en compromettre la sécurité.\n== Types d'injections SQL ==\nIl existe plusieurs types d'injection SQL :"
+   },
+   {
+    "chunk_id": "doc14_pNone_c0005",
+    "texte": "=== Attaquer la requête ===\nImaginons à présent que le script PHP exécutant cette requête ne vérifie pas les données entrantes pour garantir sa sécurité. Un hacker pourrait alors fournir les informations suivantes :\nUtilisateur : Dupont';--\nMot de passe : n'importe lequel\nLa requête devient :\nLes caractères -- marquent le début d'un commentaire en SQL. La requête est donc équivalente à :\nL'attaquant peut alors se connecter sous l'utilisateur Dupont avec n'importe quel mot de passe. Il s'agit d'une injection de SQL réussie, car l'attaquant est parvenu à injecter les caractères qu'il voulait pour modifier le comportement de la requête.\nSupposons maintenant que l'attaquant veuille non pas tromper le script SQL sur le nom d'utilisateur, mais sur le mot de passe. Il pourra alors injecter le code suivant :\nUtilisateur : Dupont\nMot de passe : ' or 1 --"
+   },
+   {
+    "chunk_id": "doc14_pNone_c0009",
+    "texte": "Utiliser des procédures stockées, à la place du SQL dynamique. Les données entrées par l'utilisateur sont alors transmises comme paramètres, qui, s'ils sont correctement utilisés par la procédure (par exemple injectés dans une requête paramétrée), évitent l'injection ;\nVérifier de manière précise et exhaustive l'ensemble des données venant de l'utilisateur. On peut, par exemple, utiliser une expression rationnelle afin de valider qu'une donnée entrée par l'utilisateur est bien de la forme souhaitée, ou profiter de fonctions de transformation spécifiques au langage ;\nUtiliser des comptes utilisateurs SQL à accès limité (en lecture-seule) quand cela est possible ;\nUtiliser des requêtes SQL paramétrées (requêtes à trous envoyées au serveur SQL, serveur à qui l'on envoie par la suite les paramètres qui boucheront les trous), ainsi c'est le SGBD qui se charge d'échapper les caractères selon le type des paramètres."
+   }
+  ]
+ },
+ {
+  "question": "Comment fonctionne le chiffrement asymétrique avec clé publique et clé privée ?",
+  "reponse": "Le chiffrement asymétrique utilise deux clés différentes : une clé publique et une clé privée. La clé publique est partagée publiquement, tandis que la clé privée reste confidentielle. Pour chiffrer un message, l'utilisateur génère un couple de clés asymétriques. Il ne partage jamais sa clé privée. Chaque fois qu'un destinataire souhaite chiffrer un message, il utilise la clé publique de l'expéditeur pour le chiffrer. Celui-ci ne peut être déchiffré que grâce à la clé privée correspondante. Cette méthode assure la sécurité car même si le message est chiffré, seul l'expéditeur pourrait le déchiffrer avec sa propre clé privée.",
+  "sources": [
+   "[1] doc03_cryptographie_asymétrique.txt (score 0.930)",
+   "[2] doc02_cryptographie.txt (score 0.908)",
+   "[3] doc03_cryptographie_asymétrique.txt (score 0.907)"
+  ],
+  "config": "E11",
+  "qid": "q06",
+  "categorie": "mecanisme",
+  "passages": [
+   {
+    "chunk_id": "doc03_pNone_c0001",
+    "texte": "La cryptographie asymétrique peut être illustrée avec l'exemple du chiffrement à clé publique et privée, dont le but, comme tout chiffrement, est de garantir la confidentialité d'une donnée lors d'une transmission de celle-ci. Le terme asymétrique s'explique par le fait qu'il utilise deux clés différentes, l'une, la clé publique, pour chiffrer, l'autre, la clé privée, pour déchiffrer. L'utilisateur qui souhaite recevoir des messages engendre un tel couple de clés. Il ne transmet à personne la clé privée alors que la clé publique est transmissible sans restriction. Quiconque souhaite lui envoyer un message confidentiel utilise la clé publique pour chiffrer celui-ci. Le message chiffré obtenu ne peut être déchiffré que connaissant la clé privée. Il peut donc être communiqué publiquement : la confidentialité du message original est garantie."
+   },
+   {
+    "chunk_id": "doc02_pNone_c0019",
+    "texte": "=== Algorithmes de cryptographie asymétrique (à clé publique et privée) ===\nPour résoudre le problème de l'échange de clés, la cryptographie asymétrique a été mise au point dans les années 1970. Elle se base sur le principe de deux clés :\nune publique, permettant le chiffrement ;\nune privée, permettant le déchiffrement.\nComme son nom l'indique, la clé publique est mise à la disposition de quiconque désire chiffrer un message. Ce dernier ne pourra être déchiffré qu'avec la clé privée, qui doit rester confidentielle.\nQuelques algorithmes de cryptographie asymétrique très utilisés :\nRSA (chiffrement et signature) ;\nDSA (signature) ;\nProtocole d'échange de clés Diffie-Hellman (échange de clé) ;\net d'autres ; voir cette liste plus complète d'algorithmes de cryptographie asymétrique."
+   },
+   {
+    "chunk_id": "doc03_pNone_c0028",
+    "texte": "== Applications ==\n=== Mécanismes d'authentification ===\nUn inconvénient majeur de l'utilisation des mécanismes de chiffrement asymétriques est le fait que la clé publique est distribuée à toutes les personnes : Bob, Carole et Alice souhaitant échanger des données de façon confidentielle. De ce fait, lorsque la personne possédant la clé privée, Alice, déchiffre les données chiffrées, elle n'a aucun moyen de vérifier avec certitude la provenance de ces données (Bob ou Carole) : on parle de problèmes d'authentification.\nAfin de résoudre ce problème, on utilise des mécanismes d'authentification permettant de garantir la provenance des informations chiffrées. Ces mécanismes sont eux aussi fondés sur le chiffrement asymétrique dont le principe est le suivant : Bob souhaite envoyer des données chiffrées à Alice en lui garantissant qu'il en est l'expéditeur.\nBob crée une paire de clés asymétriques : il définit une clé privée et diffuse librement sa clé publique (notamment à Alice)"
+   }
+  ]
+ },
+ {
+  "question": "Comment une attaque par déni de service distribué sature-t-elle un serveur ?",
+  "reponse": "Une attaque par déni de service distribué sature un serveur en saturant sa bande passante avec des requêtes volumineuses provenant de multiples sources distinctes.",
+  "sources": [
+   "[1] doc13_attaque_par_déni_de_service.txt (score 0.890)",
+   "[2] doc13_attaque_par_déni_de_service.txt (score 0.886)",
+   "[3] doc13_attaque_par_déni_de_service.txt (score 0.883)"
+  ],
+  "config": "E11",
+  "qid": "q07",
+  "categorie": "mecanisme",
+  "passages": [
+   {
+    "chunk_id": "doc13_pNone_c0026",
+    "texte": "Les attaques par déni de service distribuées sont plus difficiles à contrer. Le principe même de l'attaque par déni de service distribuée est de diminuer les possibilités de stopper l'attaque. Celle-ci émanant de nombreuses machines hostiles aux adresses différentes, bloquer les adresses IP limite l'attaque mais ne l'arrête pas. Thomas Longstaff de l'université Carnegie-Mellon explique à ce sujet que : « En réalité, la prévention doit plus porter sur le renforcement du niveau de sécurité des machines connectées au réseau [pour éviter qu'une machine puisse être compromise] que sur la protection des machines cibles [les serveurs Web] ».\nUne architecture répartie, composée de plusieurs serveurs offrant le même service gérés de sorte que chaque client ne soit pris en charge que par l'un d'entre eux, permet de répartir les points d'accès aux services et offre, en situation d'attaque, un mode dégradé (ralentissement) souvent acceptable."
+   },
+   {
+    "chunk_id": "doc13_pNone_c0000",
+    "texte": "Une attaque par déni de service (DoS attack pour Denial of Service attack en anglais) est une attaque informatique ayant pour but de rendre indisponible un service, d'empêcher les utilisateurs légitimes d'un service de l'utiliser. À l’heure actuelle la grande majorité de ces attaques se font à partir de plusieurs sources, on parle alors d'attaque par déni de service distribuée (DDoS attack pour Distributed Denial of Service attack).\nIl peut s'agir de :\nl’inondation d’un réseau afin d'empêcher son fonctionnement ;\nla perturbation des connexions entre deux machines, empêchant l'accès à un service particulier ;\nl'obstruction d'accès à un service pour une personne en particulier ;\négalement le fait d'envoyer des milliards d'octets à une box Internet.\nL'attaque par déni de service peut ainsi bloquer un serveur de fichiers, rendre impossible l'accès à un serveur web ou empêcher la distribution de courriel dans une entreprise."
+   },
+   {
+    "chunk_id": "doc13_pNone_c0007",
+    "texte": "Les premières attaques n'étaient perpétrées que par un seul « attaquant » ; rapidement, des attaques plus évoluées sont apparues, impliquant une multitude d'attaquants. On parle alors de DDoS (distributed denial of service attack). Certains pirates informatiques se sont spécialisés dans la « levée » d’armées de « zombies » qu’ils peuvent ensuite louer à d’autres personnes ou groupes malveillants pour attaquer une cible particulière. Avec la forte augmentation du nombre d’échanges commerciaux sur Internet, le nombre de chantages au déni de service a très fortement progressé.\n== Types d'attaques ==\nOn appelle « attaque par déni de service » toutes les actions ayant pour résultat la mise hors ligne d'un serveur. Techniquement, couper la connexion entre un serveur et un client, dans un but malfaisant, peut être considéré comme une attaque par déni de service. Dans les faits, les attaques par déni de service sont opérées en saturant la bande passante d'un serveur défini."
+   }
+  ]
+ },
+ {
+  "question": "Comment le protocole TLS établit-il une connexion sécurisée ?",
+  "reponse": "Selon le contexte fourni, le protocole TLS établit une connexion sécurisée via un processus appelé \"mode client-serveur\". Il permet aux parties concernées d'assurer leur identité, de protéger les données échangées et de garantir l'intégrité des informations transmises. Cette connexion sécurisée est basée sur le protocole SSL, qui a été renommé TLS par l'Internet Engineering Task Force (IETF).",
+  "sources": [
+   "[1] doc10_transport_layer_security.txt (score 0.890)",
+   "[2] doc10_transport_layer_security.txt (score 0.873)",
+   "[3] doc10_transport_layer_security.txt (score 0.872)"
+  ],
+  "config": "E11",
+  "qid": "q08",
+  "categorie": "mecanisme",
+  "passages": [
+   {
+    "chunk_id": "doc10_pNone_c0000",
+    "texte": "Transport Layer Security (TLS) ou « Sécurité de la couche de transport », et son prédécesseur Secure Sockets Layer (SSL) ou « Couche de sockets sécurisée », sont des protocoles de sécurisation des échanges par réseau informatique, notamment par Internet. Le protocole SSL a été développé à l'origine par Netscape Communications Corporation pour son navigateur Web. L'organisme de normalisation Internet Engineering Task Force (IETF) en a poursuivi le développement en le rebaptisant Transport Layer Security (TLS). On parle parfois de SSL/TLS pour désigner indifféremment SSL ou TLS.\nTLS (ou SSL) fonctionne suivant un mode client-serveur. Il permet de satisfaire les objectifs de sécurité suivants :\nl'authentification du serveur ;\nla confidentialité des données échangées (ou session chiffrée) ;\nl'intégrité des données échangées ;\nde manière optionnelle, l'authentification du client (mais dans la réalité celle-ci est souvent assurée par la couche applicative)."
+   },
+   {
+    "chunk_id": "doc10_pNone_c0001",
+    "texte": "Le protocole est très largement utilisé, et sa mise en œuvre est facilitée par le fait que les protocoles de la couche application, comme le HTTP, n'ont pas à être profondément modifiés pour utiliser une connexion sécurisée, mais seulement implémentés au-dessus de la SSL/TLS, ce qui pour le HTTP a donné le protocole HTTPS. Plusieurs extensions de TLS sont venues étendre le protocole pour aider cette collaboration, par exemple l'extension SNI.\nUn groupe de travail spécial de l'IETF a permis la création de la TLS et de son équivalent en mode non-connecté UDP, la DTLS. Depuis sa récupération par l'IETF, le protocole TLS a connu quatre versions : TLS v1.0 en 1999, TLS v1.1 en 2006, TLS v1.2 en 2008 et TLS v1.3 en 2018."
+   },
+   {
+    "chunk_id": "doc10_pNone_c0016",
+    "texte": "== Spécifications techniques ==\n=== Réseau ===\nDans la pile de protocole TCP/IP, SSL se situe entre la couche application (comme HTTP, FTP, SMTP, etc.) et la couche transport TCP.\nSon utilisation la plus commune reste cependant en dessous de HTTP. Le protocole SSL est implémenté par la couche session de la pile, ce qui a deux conséquences :\npour toute application existante utilisant TCP, il peut exister une application utilisant SSL. Par exemple, l'application HTTPS correspond à HTTP au-dessus de SSL ou encore DNS over TLS ;\nune application SSL se voit attribuer un nouveau numéro de port par l'IANA. Par exemple HTTPS est associé au port 443. Dans certains cas, le même port est utilisé avec et sans SSL. Dans ce cas, la connexion est initiée en mode non chiffré. Le tunnel est ensuite mis en place au moyen du mécanisme StartTLS. C'est le cas, par exemple, des protocoles IMAP, SMTP ou LDAP."
+   }
+  ]
+ },
+ {
+  "question": "Comment un système de détection d'intrusion repère-t-il une attaque ?",
+  "reponse": "Un système de détection d'intrusion repère une attaque en identifiant des comportements ou activités qui ne correspondent pas à ceux attendus normalement pour la cible. Ce processus implique plusieurs étapes :\n\n1. **Analyse des données** : Le système examine les données provenant de divers sources, tels que les protocoles réseau, les logs d'historique, etc., pour identifier des comportements suspects.\n\n2. **Reconnaissance de programmes malveillants** : Dans certains cas, il utilise des signatures de programmes malveillants pour détecter des actions potentiellement dangereuses.\n\n3. **Détecter les écarts par rapport à un modèle normal** : Lorsqu'un comportement est différent de ce qui était attendu précédemment, cela peut indiquer une attaque.\n\n4. **Corrélation des informations** : Les nœuds individuels peuvent communiquer entre eux pour partager des informations et corriger leurs analyses, ce qui permet de détecter des attaques complexes.\n\n5. **Réponse proactive** : Certains systèmes peuvent prendre des mesures immédiate face à une menace détectée, comme bloquer l'accès à certaines ressources ou envoyer un signal d'alerte.\n\n6. **Utilisation de modèles d'apprentissage automatique** : Des algorithmes d'apprentissage automatique peuvent être utilisés",
+  "sources": [
+   "[1] doc12_système_de_détection_d_intrusion.txt (score 0.883)",
+   "[2] doc12_système_de_détection_d_intrusion.txt (score 0.880)",
+   "[3] doc12_système_de_détection_d_intrusion.txt (score 0.872)"
+  ],
+  "config": "E11",
+  "qid": "q09",
+  "categorie": "mecanisme",
+  "passages": [
+   {
+    "chunk_id": "doc12_pNone_c0001",
+    "texte": "== Description générale ==\nLes systèmes de détection d’intrusion sont des outils ayant pour objectifs de détecter des activités malicieuses sur la cible qu'ils surveillent. Une alerte sera déclenchée dès lors qu’un comportement malicieux est détecté. Les systèmes de détection d'intrusion sont utilisés en plus des solutions traditionnelles telles que les pare-feux, pour détecter différents types d'utilisation malicieuse de leur cible qui ne peuvent être détectée par ces dernières. Pour cela, de nombreux paramètres doivent être pris en compte selon ce que l’on cherche à surveiller. En effet, le système de détection d'intrusion ne se placera pas au même endroit dans l’architecture réseau. Celui-ci peut être placé en coupure du réseau, ou sur un hôte. De plus, la temporalité de l’analyse est un paramètre important, celui-ci peut produire son analyse en temps réel ou a posteriori."
+   },
+   {
+    "chunk_id": "doc12_pNone_c0000",
+    "texte": "En sécurité informatique, un système de détection d'intrusion (ou IDS : intrusion detection system en anglais) est un mécanisme destiné à repérer des activités anormales ou suspectes sur la cible analysée (un réseau ou un hôte). Il permet ainsi d'avoir une connaissance sur les tentatives réussies comme échouées des intrusions.\nIl existe deux grandes catégories d'IDS, les plus connues sont les détections par signatures (reconnaissance de programme malveillant) et les détections par anomalies (détecter les écarts par rapport à un modèle représentant les bons comportements, cela est souvent associé a de l'apprentissage automatique).\nIl est aussi possible de classifier les IDS selon la cible qu'ils vont surveiller, les plus communs sont les systèmes de détection d'intrusion réseau et les systèmes de détection d'intrusion hôte.\nCertains IDS ont la possibilité de répondre aux menaces qu'ils ont détectées, ces IDS avec capacité de réponse sont des systèmes de prévention d'intrusion."
+   },
+   {
+    "chunk_id": "doc12_pNone_c0019",
+    "texte": "La dernière approche, permet d'éviter d'avoir des points de défaillance, qui pourrait mettre à mal tout le système de détection. Pour cela, chaque nœud est collecteur d'information ainsi qu'analyseur. Ces nœuds détectent localement les attaques et sont capables de corréler les informations des nœuds voisins pour détecter les attaques globales.\n=== Autres ===\nIl existe également d'autres familles de systèmes de détection d'intrusion. Parmi celles-ci, nous pouvons retrouver les familles suivantes :\nWIDS (Wireless Intrusion Detection System)\nCe type de système de détection d'intrusion permet de détecter et d'avertir sur les attaques spécifiques aux réseaux sans-fil (découverte de réseau, attaque de l'homme du milieu, attaque par déni de service...).\nAPHIDS (Agent-Based Programmable Hybrid Intrusion Detection System)"
+   }
+  ]
+ },
+ {
+  "question": "Comment un VPN protège-t-il les communications ?",
+  "reponse": "Un VPN protège les communications en changeant l'adresse IP source publique de ses connexions pour rendre plus difficile l'identification et la localisation approximative de l'ordinateur émetteur par le fournisseur de service. Il utilise également des informations de l'infrastructure de VPN pour identifier l'utilisateur. Cependant, il ne protège pas complètement contre toutes les menaces, car les infrastructures de VPN peuvent recueillir des données de navigation de leurs clients, ce qui peut compromettre l'anonymat. En outre, le kill switch peut être utilisé pour couper automatiquement le réseau lorsqu'il se déconnecte, mais cela peut entraîner une perte de sécurité.",
+  "sources": [
+   "[1] doc11_réseau_privé_virtuel.txt (score 0.877)",
+   "[2] doc11_réseau_privé_virtuel.txt (score 0.865)",
+   "[3] doc11_réseau_privé_virtuel.txt (score 0.862)"
+  ],
+  "config": "E11",
+  "qid": "q10",
+  "categorie": "mecanisme",
+  "passages": [
+   {
+    "chunk_id": "doc11_pNone_c0003",
+    "texte": "Un VPN dispose généralement aussi d'une « passerelle » permettant d'accéder à l'internet, ce qui permet de changer l'adresse IP source publique de ses connexions. Cela rend plus difficile l'identification et la localisation approximative de l'ordinateur émetteur par le fournisseur de service. Cependant, l'infrastructure de VPN (généralement un serveur) dispose des informations permettant d'identifier l'utilisateur : par exemple, les sociétés proposant des VPN gratuits ou payants peuvent récolter les données de navigation de leurs clients, ce qui relativise l'apparent anonymat de ces services. Cela permet aussi de contourner les restrictions géographiques de certains services proposés sur Internet.\nNéanmoins, la mise en cause d'un supposé rançonneur sur Internet montre que les VPN ne permettent pas d'anonymiser une connexion sous le système d'exploitation Windows du fait de son identifiant unique GDID, même en utilisant un service comme Ngrok."
+   },
+   {
+    "chunk_id": "doc11_pNone_c0007",
+    "texte": "=== Kill switch ===\nSi le VPN se déconnecte, le trafic sera généralement automatiquement redirigé par défaut sur le réseau classique. On perd alors la sécurité du VPN sans toujours que cela se remarque. On ajoute alors un programme dit \"kill switch\" qui coupera automatiquement le réseau et garantira ainsi la sécurité.\n== Serveur VPN ==\n== Aspects généraux ==\n=== Chiffrement ===\nLes connexions VPN ne sont pas nécessairement chiffrées. Cependant, si l'on ne chiffre pas, des éléments intermédiaires sur le réseau peuvent accéder au trafic du VPN, ce qui peut être problématique si les informations qui y transitent sont sensibles. De plus, des techniques de DPI permettent à des pare-feux de filtrer le trafic du VPN s'il n'est pas chiffré.\n=== Protocoles ===\nUn réseau privé virtuel utilise un ou plusieurs protocoles parmi les suivants :"
+   },
+   {
+    "chunk_id": "doc11_pNone_c0000",
+    "texte": "En informatique, un réseau privé virtuel (RPV) ou réseau virtuel privé (RVP ; plus communément abrégé en VPN, de l'anglais : virtual private network), est un système permettant de créer un lien direct entre des ordinateurs distants, connectés à des réseaux locaux (LAN) différents, qui isole leurs échanges du reste du trafic se déroulant sur des réseaux de télécommunication publics.\nOn utilise notamment cette technologie en situation de télétravail ainsi que dans le cadre de l'informatique en nuage.\n== Types ==\nLe VPN peut être de type point à point, utilisé entre un client et un concentrateur.\nDans une autre acception, le VPN peut exister sous la forme d'un réseau privé virtuel hermétique et distribué sur un nuage MPLS. Les ordinateurs sur ce VPN y sont souvent raccordés physiquement, la notion de « virtuel » se rapportant alors au fait que l'infrastructure MPLS fait circuler plusieurs réseaux virtuels étanches entre eux."
+   }
+  ]
+ },
+ {
+  "question": "Quels sont les types de systèmes de détection d'intrusion (réseau, hôte) ?",
+  "reponse": "Selon le contexte fourni :\n\n1. Les systèmes de détection d'intrusion réseaux comprennent Snort, Bro, Suricata, Enterasys, Check Point, Tipping Point, AIDE, Chkrootkit, CrowdSec, DarkSpy, Fail2ban, IceSword (en français), OSSEC, Rkhunter, Rootkit Unhooker, Tripwire.\n\n2. Les systèmes de détection d'intrusion hôtes incluent AIDE, Chkrootkit, Crowdssec, DarkSpy, Fail2ban, IceSword (en français), OSSEC, Rkhunter, Rootkit Unhooker, Tripwire.",
+  "sources": [
+   "[1] doc12_système_de_détection_d_intrusion.txt (score 0.888)",
+   "[2] doc12_système_de_détection_d_intrusion.txt (score 0.882)",
+   "[3] doc12_système_de_détection_d_intrusion.txt (score 0.880)"
+  ],
+  "config": "E11",
+  "qid": "q11",
+  "categorie": "precis",
+  "passages": [
+   {
+    "chunk_id": "doc12_pNone_c0015",
+    "texte": "=== Systèmes de détection d'intrusion hôtes ===\nLes systèmes de détection d'intrusion hôte (ou HIDS : Host-based Intrusion Detection System) sont des IDS mis en place directement sur les hôtes à surveiller. Ils vont directement analyser les fichiers de l'hôte, les différents appels système et aussi les événements réseaux. Par conséquent ces analyses sont strictement limitées à l'hôte sur laquelle l'HIDS est installé et n'ont aucune vue sur le réseau.\nLes HIDS agissent comme des antivirus mais en plus poussé, car les antivirus ne sont intéressés que par les activités malveillantes du poste alors qu'un HIDS va pouvoir intervenir s'il détecte des attaques par dépassement de tampon et concernant les processus système par exemple."
+   },
+   {
+    "chunk_id": "doc12_pNone_c0020",
+    "texte": "Ce type de système de détection d'intrusion se base sur des agents autonomes réactifs, capables de communiquer avec d'autres systèmes, ou de se déplacer d'hôte en hôte (on parle alors d'agents mobiles), permettant ainsi de réduire l'impact réseau du système de détection d'intrusion pour sa collecte de données.\nHAMA-IDS (Hybrid Approach-based Mobile Agent Intrusion Detection System)\nCette méthode de détection basée sur des agents mobiles, possédant à la fois une base de signature d'intrusion (SIDS), et une base contenant des informations sur le système recueilli à l'aide de statistiques (peut être assimilé à un AIDS).\n== Exemples de systèmes de détection d’intrusion ==\n=== Systèmes de détection d'intrusion réseaux ===\nSnort\nBro\nSuricata\nEnterasys\nCheck Point\nTipping Point\n=== Systèmes de détection d'intrusion hôtes ===\nAIDE\nChkrootkit\nCrowdSec\nDarkSpy\nFail2ban\nIceSword (fr)\nOSSEC\nRkhunter\nRootkit Unhooker\nTripwire\n=== Hybrides ===\nPrelude\nOSSIM"
+   },
+   {
+    "chunk_id": "doc12_pNone_c0000",
+    "texte": "En sécurité informatique, un système de détection d'intrusion (ou IDS : intrusion detection system en anglais) est un mécanisme destiné à repérer des activités anormales ou suspectes sur la cible analysée (un réseau ou un hôte). Il permet ainsi d'avoir une connaissance sur les tentatives réussies comme échouées des intrusions.\nIl existe deux grandes catégories d'IDS, les plus connues sont les détections par signatures (reconnaissance de programme malveillant) et les détections par anomalies (détecter les écarts par rapport à un modèle représentant les bons comportements, cela est souvent associé a de l'apprentissage automatique).\nIl est aussi possible de classifier les IDS selon la cible qu'ils vont surveiller, les plus communs sont les systèmes de détection d'intrusion réseau et les systèmes de détection d'intrusion hôte.\nCertains IDS ont la possibilité de répondre aux menaces qu'ils ont détectées, ces IDS avec capacité de réponse sont des systèmes de prévention d'intrusion."
+   }
+  ]
+ },
+ {
+  "question": "Quels algorithmes de hachage courants existent (MD5, SHA-1, SHA-256) ?",
+  "reponse": "Les algorithmes de hachage courants mentionnés dans le contexte sont :\n\n1. MD5\n2. SHA-1\n3. SHA-256",
+  "sources": [
+   "[1] doc04_fonction_de_hachage_cryptographique.txt (score 0.879)",
+   "[2] doc04_fonction_de_hachage_cryptographique.txt (score 0.878)",
+   "[3] doc02_cryptographie.txt (score 0.877)"
+  ],
+  "config": "E11",
+  "qid": "q12",
+  "categorie": "precis",
+  "passages": [
+   {
+    "chunk_id": "doc04_pNone_c0012",
+    "texte": "Des valeurs de hachage obtenues par les algorithmes MD5, SHA-1 ou SHA-2 sont parfois affichées avec les fichiers correspondants sur des sites Web ou des forums informatiques pour permettre la vérification de l'intégrité des fichiers. Cette pratique établit une chaîne de confiance pourvu que les valeurs de hachage soient affichées sur un site sécurisé par HTTPS.\nLa sécurité de la fonction de hachage utilisée, en particulier la résistance à une attaque par préimage est importante. Le ver informatique FLAME en 2012 a par exemple profité du fait que les certificats de confiance utilisés par Microsoft signaient une empreinte MD5 pour pouvoir s’installer discrètement en se faisant passer pour un composant système."
+   },
+   {
+    "chunk_id": "doc04_pNone_c0005",
+    "texte": "Une fonction de hachage cryptographiquement sûre peut tout de même avoir des propriétés indésirables. Actuellement, des fonctions populaires de hachage cryptographique (MD5, SHA-1 et la plupart des SHA-2) sont vulnérables à des attaques qui allongent la longueur du message : en effet, si hachage(m1) et la longueur de m1 sont connus, en choisissant un m2 approprié, un attaquant peut calculer hachage(m1 || m2) où || désigne la concaténation. Cette particularité peut être utilisée pour briser des algorithmes d'authentification fondés sur des fonctions de hachage. Les HMAC (en anglais Keyed-Hash Message Authentication Code) permet de corriger cette faiblesse.\nOn pourrait augmenter la sécurité des fonctions de hachage cryptographiques en exigeant des propriétés additionnelles pour ces fonctions. Par exemple,\nil est impossible de trouver deux messages ayant des empreintes numériques semblables ;"
+   },
+   {
+    "chunk_id": "doc02_pNone_c0021",
+    "texte": "La plupart des algorithmes de cryptographie asymétrique sont vulnérables à des attaques utilisant un calculateur quantique, à cause de l'algorithme de Shor. La branche de la cryptographie visant à garantir la sécurité en présence d'un tel adversaire est la cryptographie post-quantique.\n=== Fonctions de hachage ===\nUne fonction de hachage est une fonction qui convertit un grand ensemble en un plus petit ensemble, l'empreinte. Il est impossible de la déchiffrer pour revenir à l'ensemble d'origine, ce n'est donc pas une technique de chiffrement.\nQuelques fonctions de hachage très utilisées :\nMD5 ;\nSHA-1 ;\nSHA-256 ;\net d'autres ; voir cette liste plus complète d'algorithmes de hachage.\nL'empreinte d'un message ne dépasse généralement pas 256 bits (maximum 512 bits pour SHA-512) et permet de vérifier son intégrité.\n== Communauté ==\nProjet NESSIE\nAdvanced Encryption Standard process"
+   }
+  ]
+ },
+ {
+  "question": "Quel est le rôle d'une autorité de certification dans une PKI ?",
+  "reponse": "L'autorité de certification joue un rôle crucial dans une PKI en émettant des certificats x.509 qui sont utilisés pour authentifier les identités des utilisateurs et des applications. Elle vérifie l'identité du détenteur de la clé publique et assure qu'elle est correctement configurée pour générer des certificats valides.",
+  "sources": [
+   "[1] doc09_infrastructure_à_clés_publiques.txt (score 0.884)",
+   "[2] doc03_cryptographie_asymétrique.txt (score 0.865)",
+   "[3] doc09_infrastructure_à_clés_publiques.txt (score 0.857)"
+  ],
+  "config": "E11",
+  "qid": "q13",
+  "categorie": "precis",
+  "passages": [
+   {
+    "chunk_id": "doc09_pNone_c0001",
+    "texte": "Une erreur courante est d'assimiler le terme « infrastructure de gestion de clés » à « autorité de certification ». Il existe en fait plusieurs modèles d'IGC décrits dans la suite de cet article, l'autorité de certification étant un modèle parmi d'autres. Cette erreur provient probablement du terme PKIX, pour PKI X.509, qui est lui bien associé aux autorités de certification et aux certificats X.509.\n== Description de l'infrastructure à clés publiques ==\n=== Rôle d'une infrastructure à clés publiques ===\nUne infrastructure à clés publiques (ICP ou PKI) assiste les utilisateurs pour obtenir les clés publiques nécessaires. Ces clés publiques permettent d'effectuer des opérations cryptographiques, comme le chiffrement et la signature numérique qui offrent les garanties suivantes lors des transactions électroniques :\nconfidentialité : elle garantit que seul le destinataire (ou le possesseur) légitime d'un bloc de données ou d'un message peut en avoir une vision intelligible ;"
+   },
+   {
+    "chunk_id": "doc03_pNone_c0023",
+    "texte": "=== Infrastructure à clés publiques ===\nUne approche pour prévenir de telles attaques implique l'utilisation d'une infrastructure à clé publique (PKI) ; un ensemble de rôles, de politiques et de procédures nécessaires pour créer, gérer, distribuer, utiliser, stocker et révoquer des certificats numériques et gérer le chiffrement à clé publique. Cependant, cela a des faiblesses potentielles. Par exemple, l'autorité de certification émettant le certificat doit être reconnue par toutes les parties participantes pour avoir correctement vérifié l'identité du détenteur de la clé, pour s'être assurée de l'exactitude de la clé publique lorsqu'elle émet un certificat, pour être à l'abri du piratage informatique, et avoir pris des dispositions avec tous les participants pour vérifier tous leurs certificats avant que les communications protégées puissent commencer."
+   },
+   {
+    "chunk_id": "doc09_pNone_c0003",
+    "texte": "== Notes et références ==\n== Voir aussi ==\n=== Articles connexes ===\nAutorité de certification\nAutorité d’enregistrement\nIDnomic (éditeur de solutions logicielles)\nEJBCA (solution logicielle)\nCryptographie asymétrique\nCertificat électronique\nAuthentification forte\nSignature numérique\nChiffrement\nToile de confiance\nIdentité numérique (Internet)\n=== Liens externes ===\n==== Solutions applicatives ====\n(en) EJBCA (Open source) (site officiel)\n(en) OpenCA (Open source)\n(en) Projets PKI sur Mozilla.Org (Open source)\nPortail de la cryptologie Portail de la sécurité des systèmes d'information Portail des télécommunications"
+   }
+  ]
+ },
+ {
+  "question": "Quels sont les facteurs d'authentification forte ?",
+  "reponse": "Selon le contexte fourni :\n\n1. Facteur mémoriel : ce que l'entité connaît (un mot de passe, un code confidentiel, une phrase secrète, etc.)\n2. Facteur matériel : ce que l'entité détient (un mobile multifonction, une carte magnétique, une radio-identification, une clé USB, un assistant personnel numérique, une carte à puce, etc.)\n3. Ce que l'entité est : facteur corporel (empreinte digitale, empreinte rétinienne, structure de la main, structure osseuse de l'œil, etc.)\n\nCes trois éléments constituent généralement les facteurs d'authentification forte.",
+  "sources": [
+   "[1] doc08_authentification_forte.txt (score 0.889)",
+   "[2] doc08_authentification_forte.txt (score 0.871)",
+   "[3] doc08_authentification_forte.txt (score 0.862)"
+  ],
+  "config": "E11",
+  "qid": "q14",
+  "categorie": "precis",
+  "passages": [
+   {
+    "chunk_id": "doc08_pNone_c0003",
+    "texte": "Le principe de l'authentification forte est d'utiliser au moins deux facteurs de nature distincte afin de rendre la tâche plus compliquée à un éventuel attaquant.\nLes facteurs d'authentification sont classiquement présentés comme suit :\nfacteur mémoriel ; ce que l'entité connaît (un mot de passe, un code confidentiel, une phrase secrète, etc.) ;\nfacteur matériel ; ce que l'entité détient (un mobile multifonction, une carte magnétique, une radio-identification, une clé USB, un assistant personnel numérique, une carte à puce, etc.), c'est-à-dire un élément physique appelé jeton d'authentification, « authentifieur » ou « token » ;\nce que l'entité\nest ; facteur corporel (soit pour une personne physique, une empreinte digitale, une empreinte rétinienne, la structure de sa main, la structure osseuse de son visage ou tout autre élément biométrique) ;"
+   },
+   {
+    "chunk_id": "doc08_pNone_c0000",
+    "texte": "L’authentification forte est, en sécurité des systèmes d'information, une procédure d’identification qui requiert la concaténation d’au moins deux facteurs d’authentification différents.\nLa directive européenne DSP2 entrée en vigueur en 2018 et 2019 fixe notamment les règles de « l'authentification forte » dans le secteur bancaire, secteur influent dans le domaine.\nEn 2021, l’ANSSI distingue l’authentification forte de l’authentification multifacteur : l’authentification forte, dans cette définition, repose sur des mécanismes cryptographiques jugés forts mais pas nécessairement sur plusieurs facteurs d’authentification."
+   },
+   {
+    "chunk_id": "doc08_pNone_c0002",
+    "texte": "Ainsi, pour le commerce en ligne, un achat réalisé en confirmant le mot de passe ou le SMS reçu sur son téléphone portable, indique seulement que ce message affiché au propriétaire de la ligne de téléphone a été recopié sur une page web du site marchand (même si l'ouverture de session du téléphone se fait par biométrie). Mais ne suppose aucunement de l'engagement du propriétaire de la ligne car ce dernier n'a pas été authentifié (cas du vol d'un portable et utilisation par un tiers). Autrement dit, aucune preuve matérielle ne permet de s'assurer de son engagement dans la transaction.\nEn synthèse, la charge de la preuve émanant d'un tiers de confiance distingue l'identification de l'authentification en cas de litige ou de contestation.\n== Les facteurs de l'authentification forte ==\nLes systèmes d'authentification simple utilisent un seul facteur (en général un facteur mémoriel tel qu'un mot de passe)."
+   }
+  ]
+ },
+ {
+  "question": "Quels sont les types de logiciels malveillants (virus, ver, cheval de Troie) ?",
+  "reponse": "Selon le contexte fourni, les types de logiciels malveillants mentionnés incluent :\n\n- Virus\n- Ver (Chevaux de Troie)\n- Cheval de Troie\n- Malware (dans son sens général)\n\nIl est important de noter que ces termes sont utilisés de manière ambiguë, car \"vérus\" peut également désigner un type spécifique de logiciel malveillant appelé \"vérus\". Le contexte précise que les maliciels englobent divers types de logiciels nuisibles, y compris les viruses, les chevaux de Troie, les chevaux de Troie, les maldocs, etc., mais il ne donne pas de détails supplémentaires sur leurs catégories exactes.",
+  "sources": [
+   "[1] doc15_logiciel_malveillant.txt (score 0.905)",
+   "[2] doc15_logiciel_malveillant.txt (score 0.888)",
+   "[3] doc15_logiciel_malveillant.txt (score 0.874)"
+  ],
+  "config": "E11",
+  "qid": "q15",
+  "categorie": "precis",
+  "passages": [
+   {
+    "chunk_id": "doc15_pNone_c0000",
+    "texte": "Un logiciel malveillant ou maliciel, aussi dénommé logiciel nuisible ou programme malveillant ou pourriciel (de l'anglais malware [ˈmælwɛɚ]), est un programme développé dans le but de nuire à un système informatique, sans le consentement de l'utilisateur dont l'ordinateur est infecté. Il existe plusieurs méthodes utilisées par les pirates pour infecter un ordinateur, comme le phishing (hameçonnage par courriel) ou le téléchargement automatique d'un fichier par exemple.\nDe nos jours, le terme « virus » est souvent employé, à tort, pour désigner toutes sortes de logiciels malveillants. En effet, les maliciels englobent les virus, les vers, les chevaux de Troie, ainsi que d'autres menaces. La catégorie des virus informatiques, qui a longtemps été la plus répandue, a cédé sa place aux chevaux de Troie en 2005."
+   },
+   {
+    "chunk_id": "doc15_pNone_c0004",
+    "texte": "=== Chevaux de Troie ===\nLes chevaux de Troie (Trojan horse) sont divisés en plusieurs sous-catégories, et comprennent notamment les portes dérobées, les droppers, les notificateurs, les logiciels espions (dont les keyloggers) etc. Ils ont chacun des objectifs spécifiques. Certains chevaux de Troie utilisent également des rootkits pour dissimuler leur activité.\n=== Maldocs ===\nLes maldocs (contraction du terme anglais malicious documents) sont des documents informatiques malveillants.\nIls se distinguent selon leur mécanisme de propagation :\nMaldoc de vulnérabilité\nExploite une vulnérabilité préexistante.\nExécute sa charge utile à l'ouverture.\nExemple : document malveillant au format PDF.\nMaldoc de fonctionnalité\nA directement accès aux ressources du système.\nFait passer sa charge d'un système à un autre.\nExemples : documents malveillants aux formats AutoCAD, HTA, ou de suite bureautique contenant une macro"
+   },
+   {
+    "chunk_id": "doc15_pNone_c0001",
+    "texte": "== Terminologie ==\nLe terme « logiciel malveillant », dont l'usage est préconisé par la Commission générale de terminologie et de néologie en France, est une traduction du mot anglais « malware », qui est une contraction de « malicious » (qui signifie « malveillant », et non « malicieux ») et « software » (« logiciel »). Les synonymes utilisés sont : « maliciel », « logiciel nuisible », « logiciel pernicieux » (variante essentiellement employée au Canada), « pourriciel », « antiprogramme ».\n== Classification ==\nLes logiciels malveillants peuvent être classés en fonction des trois mécanismes suivants :\nle mécanisme de propagation (par exemple, un ver se propage sur un réseau informatique en exploitant une faille applicative ou humaine) ;\nle mécanisme de déclenchement (par exemple, la bombe logique — comme la bombe logique surnommée vendredi 13 — se déclenche lorsqu'un évènement survient) ;"
+   }
+  ]
+ },
+ {
+  "question": "Comment la cryptographie asymétrique et les certificats permettent-ils d'authentifier un site web via TLS ?",
+  "reponse": "Selon le contexte, la cryptographie asymétrique et les certificats numériques sont utilisés pour authentifier un site web via TLS comme suit :\n\n1. Les certificats numériques contiennent la clé publique de l'entité associée au certificat, tandis que la clé privée est stockée par cette même entité. \n\n2. Lorsque le client se connecte à un site web qui utilise TLSv1.2 ou inférieur, il génère une clé de chiffrement symétrique et la chiffe à l'aide de la clé publique contenue dans le certificat du serveur.\n\n3. Le serveur déchiffre cette clé de session avec sa propre clé privée.\n\n4. Ensuite, le client et le serveur commencent à échanger des données en chiffrant ces données ensemble avec la clé de session commune.\n\n5. À partir de ce moment, toute communication sécurisée est effectuée via cette clé de session chiffrée.\n\n6. Pour confirmer l'authenticité du serveur, le client vérifie si le certificat du serveur a bien été signé par une autorité de certification reconnue.\n\n7. Si le certificat est valide, cela signifie que le serveur a confirmé sa présence et ses capacités, ce qui renforce",
+  "sources": [
+   "[1] doc10_transport_layer_security.txt (score 0.884)",
+   "[2] doc03_cryptographie_asymétrique.txt (score 0.879)",
+   "[3] doc10_transport_layer_security.txt (score 0.875)"
+  ],
+  "config": "E11",
+  "qid": "q16",
+  "categorie": "multi",
+  "passages": [
+   {
+    "chunk_id": "doc10_pNone_c0010",
+    "texte": "=== Authentification par certificat numérique ===\nDans la majorité des cas, l'utilisateur authentifie le serveur TLS sur lequel il se connecte. Cette authentification est réalisée par l'utilisation d'un certificat numérique X.509 délivré par une autorité de certification (AC). Des applications web peuvent utiliser l'authentification du poste client en exploitant TLS. Il est alors possible d'offrir une authentification mutuelle entre le client et le serveur. Le certificat client peut être stocké au format logiciel sur le poste client ou fourni par un dispositif matériel (carte à puce, token USB). Cette solution permet d'offrir des mécanismes d'authentification forte.\n=== Principe de fonctionnement dans les navigateurs web ===\nLorsqu'un utilisateur se connecte à un site web qui utilise TLSv1.2 (ou inférieur), les étapes suivantes ont lieu :\nle client envoie au serveur une demande de mise en place de connexion sécurisée par TLS."
+   },
+   {
+    "chunk_id": "doc03_pNone_c0031",
+    "texte": "=== Certificats ===\nLa cryptographie asymétrique est également utilisée avec les certificats numériques, celui-ci contenant la clé publique de l'entité associée au certificat. La clé privée est quant à elle stockée au niveau de cette dernière entité. Une application des certificats est par exemple la mise en œuvre d'une infrastructure à clés publiques (PKI) pour gérer l'authentification et la signature numérique d'une entité, par exemple un serveur web (Apache avec le module SSL par exemple), ou simplement un client souhaitant signer et chiffrer des informations à l'aide de son certificat de la façon décrite dans les sections précédentes.\n== Sécurité ==\nUn chiffrement symétrique au moyen d'une clé de 128 bits propose 2128 (~ 3,4 1038) façons de chiffrer un message. Un pirate qui essaierait de déchiffrer le message par la force brute devrait les essayer une par une."
+   },
+   {
+    "chunk_id": "doc10_pNone_c0012",
+    "texte": "En cas de réussite, cela signifie que le serveur a lui-même signé son certificat. Un message d'avertissement prévient éventuellement l'utilisateur que l'identité du serveur n'a pas été vérifiée par une autorité de certification et qu'il peut donc s'agir potentiellement d'un site frauduleux.\nEn cas d'échec, le certificat est invalide, la connexion ne peut pas aboutir.\nLe client génère une clé de chiffrement symétrique, appelée clé de session, qu'il chiffre à l'aide de la clé publique contenue dans le certificat du serveur puis transmet cette clé de session au serveur.\nLe serveur déchiffre la clé de session envoyée par le client grâce à sa clé privée.\nLe client et le serveur commencent à s'échanger des données en chiffrant celles-ci avec la clé de session qu'ils ont en commun. On considère à partir de ce moment que la connexion TLS est établie entre le client et le serveur."
+   }
+  ]
+ },
+ {
+  "question": "Quels moyens (pare-feu, détection d'intrusion) aident à se protéger d'un déni de service ?",
+  "reponse": "Le système de détection d'intrusion (IDS) et le système de prévention d'intrusion (IPS) aident à se protéger d'un déni de service.",
+  "sources": [
+   "[1] doc05_pare_feu_informatique.txt (score 0.849)",
+   "[2] doc13_attaque_par_déni_de_service.txt (score 0.849)",
+   "[3] doc13_attaque_par_déni_de_service.txt (score 0.848)"
+  ],
+  "config": "E11",
+  "qid": "q17",
+  "categorie": "multi",
+  "passages": [
+   {
+    "chunk_id": "doc05_pNone_c0013",
+    "texte": "HTTP (restriction des URL accessibles),\nCourriel (Anti-pourriel),\nLogiciel antivirus, anti-logiciel malveillant\nTraduction d'adresse réseau,\nTunnels IPsec, PPTP, L2TP,\nIdentification des connexions,\nServeur Web pour offrir une interface de configuration agréable,\nServeur mandataire (« proxy » en anglais),\nSystème de détection d'intrusion (« IDS » en anglais)\nSystème de prévention d'intrusion (« IPS » en anglais)\n== Notes et références ==\n== Voir aussi ==\n=== Articles connexes ===\nListe de pare-feux\nBastion (informatique)\nSécurité informatique\nZone démilitarisée (informatique)\nPare-feu virtuel\n=== Liens externes ===\n10 ans de sécurité applicative - un article de DenyAll (Web Application Firewall)\n« NAXSI - Web Application Firewall (WAF) Opensource basé sur nginx », sur GitHub (consulté le 26 août 2026)\n« Comment ça marche, un pare-feu ? », sur commentcamarche.net via Internet Archive (consulté le 26 août 2026)"
+   },
+   {
+    "chunk_id": "doc13_pNone_c0025",
+    "texte": "Les commandes sont transmises d’une manière asynchrone via un flux « sortant », qu’il s’agisse du point de vue du maitre ou de l’agent. Il est donc plus probable que le zombie puisse obtenir ses ordres ;\navec le support SSL il est impossible de détecter les commandes passées, et par conséquent d’identifier le canal IRC servant de relais. De la même manière le maître est quasi-indétectable ;\nl’attaquant dispose d’une plate-forme de relais (le canal IRC)\n== Prévention et protections ==\nLes attaques par déni de service non distribuées peuvent être contrées en identifiant l'adresse IP de la machine émettant les attaques et en la bannissant au niveau du pare-feu ou du serveur. Les paquets IP provenant de la machine hostile sont dès lors rejetés sans être traités empêchant que le service du serveur ne soit saturé et ne se retrouve donc hors-ligne."
+   },
+   {
+    "chunk_id": "doc13_pNone_c0029",
+    "texte": "=== Motifs ===\nDepuis quelques années, l'attaque par déni de service distribuée est utilisée à des fins de chantage auprès d'entreprises dont l'activité commerciale repose sur la disponibilité de leur site web. Ces fraudes sont habituellement le fait d'organisations criminelles (mafieuses) et non de pirates isolés.\nIl arrive fréquemment qu'une attaque par déni de service soit financée par une entreprise concurrente de l'entreprise ciblée dans le but de récupérer des parts de marché et de lui faire perdre de l'argent. Financer une attaque par déni de service distribuée contre un concurrent peut être rentable, notamment contre une entreprise qui n'a pas implémenté de mesure de mitigation. En 2015, 12% des entreprises ayant répondu à un sondage de Kaspersky pensent avoir été victimes d'une attaque par déni de service provenant de leur concurrence."
+   }
+  ]
+ },
+ {
+  "question": "Quel lien entre hameçonnage et rançongiciel, et comment l'authentification forte réduit-elle le risque ?",
+  "reponse": "Je ne sais pas d'après les documents.",
+  "sources": [
+   "[1] doc06_hameçonnage.txt (score 0.849)",
+   "[2] doc06_hameçonnage.txt (score 0.847)",
+   "[3] doc06_hameçonnage.txt (score 0.841)"
+  ],
+  "config": "E11",
+  "qid": "q18",
+  "categorie": "multi",
+  "passages": [
+   {
+    "chunk_id": "doc06_pNone_c0008",
+    "texte": "Du fait de cette technique d'hameçonnage, les navigateurs web ont été améliorés afin de prévenir leurs utilisateurs lorsqu'ils détectent cette manœuvre. Ainsi, dans le cas précédent, le navigateur Firefox proposerait le message suivant :\nVous êtes sur le point de vous connecter au site « 88.132.11.17 » avec le nom d'utilisateur « a », mais ce site web ne nécessite pas d'authentification. Il peut s'agir d'une tentative pour vous induire en erreur.\n« 88.132.11.17 » est-il bien le site que vous voulez visiter ?\nCette technique d'hameçonnage est donc aujourd'hui minoritaire."
+   },
+   {
+    "chunk_id": "doc06_pNone_c0000",
+    "texte": "L'hameçonnage, filoutage ou phishing ([ˈfɪʃɪŋ] ) est une technique utilisée par des fraudeurs pour pouvoir obtenir des renseignements personnels dans le but d'usurper une identité. La technique consiste à faire croire à la victime qu'elle s'adresse à un tiers de confiance — banque, administration, entreprise… — afin de lui soutirer des renseignements personnels : mot de passe, numéro de carte de crédit, numéro ou photocopie de la carte d'identité, date de naissance… En effet, le plus souvent, une copie exacte d'un site web est réalisée dans l'optique de faire croire à la victime qu'elle se trouve sur le site web officiel où elle pensait se connecter. La victime va ainsi saisir ses codes personnels qui seront récupérés par celui qui a créé le faux site, il aura ainsi accès aux données personnelles de la victime et pourra dérober tout ce que la victime possède sur ce site."
+   },
+   {
+    "chunk_id": "doc06_pNone_c0019",
+    "texte": "== Signalement ==\n=== En France ===\nSignal spam est un service mis en place en France pour signaler un courriel d'hameçonnage.\nPhishing Initiative est un autre service mis en avant par les pouvoir publics en France\n== Notes et références ==\n=== Notes ===\n=== Références ===\n== Voir aussi ==\n=== Articles connexes ===\nHameçonnage par téléphone\nHameçonnage de type loterie\nAuthentification forte\nCrimeware\nDKIM, technologie de lutte contre l’hameçonnage\nIn-session phishing\nIngénierie sociale (sécurité de l'information)\nPharming\nUsurpation d'identité\nSocial Engineering Toolkit (logiciel permettant la mise en place de diverses techniques d'hameçonnage)\nVulnérabilité des services d'authentification web\nUtilisation frauduleuse des instruments de paiement\n33700\n=== Liens externes ===\nRessource relative à l'audiovisuel : France 24\n(fr) Phishing Initiative : site web de l'association Phishing Initiative\n(en) Anti-Phishing Working Group"
+   }
+  ]
+ },
+ {
+  "question": "Comment le hachage et la cryptographie asymétrique se combinent-ils pour la signature numérique ?",
+  "reponse": "Je ne sais pas d'après les documents.",
+  "sources": [
+   "[1] doc02_cryptographie.txt (score 0.886)",
+   "[2] doc04_fonction_de_hachage_cryptographique.txt (score 0.872)",
+   "[3] doc04_fonction_de_hachage_cryptographique.txt (score 0.872)"
+  ],
+  "config": "E11",
+  "qid": "q19",
+  "categorie": "multi",
+  "passages": [
+   {
+    "chunk_id": "doc02_pNone_c0021",
+    "texte": "La plupart des algorithmes de cryptographie asymétrique sont vulnérables à des attaques utilisant un calculateur quantique, à cause de l'algorithme de Shor. La branche de la cryptographie visant à garantir la sécurité en présence d'un tel adversaire est la cryptographie post-quantique.\n=== Fonctions de hachage ===\nUne fonction de hachage est une fonction qui convertit un grand ensemble en un plus petit ensemble, l'empreinte. Il est impossible de la déchiffrer pour revenir à l'ensemble d'origine, ce n'est donc pas une technique de chiffrement.\nQuelques fonctions de hachage très utilisées :\nMD5 ;\nSHA-1 ;\nSHA-256 ;\net d'autres ; voir cette liste plus complète d'algorithmes de hachage.\nL'empreinte d'un message ne dépasse généralement pas 256 bits (maximum 512 bits pour SHA-512) et permet de vérifier son intégrité.\n== Communauté ==\nProjet NESSIE\nAdvanced Encryption Standard process"
+   },
+   {
+    "chunk_id": "doc04_pNone_c0000",
+    "texte": "Une fonction de hachage cryptographique est une fonction de hachage qui, à une donnée de taille arbitraire, associe une image de taille fixe, et dont une propriété essentielle est qu'elle est pratiquement impossible à inverser, c'est-à-dire que si l'image d'une donnée par la fonction se calcule très efficacement, le calcul inverse d'une donnée d'entrée ayant pour image une certaine valeur se révèle impossible sur le plan pratique. Pour cette raison, on dit d'une telle fonction qu'elle est à sens unique.\nEn raison de leur ubiquité, ces fonctions à sens unique ont été appelées les chevaux de trait de la cryptographie moderne. La donnée d'entrée de ces fonctions est souvent appelée message ; la valeur de sortie est souvent appelée valeur de hachage, empreinte numérique, empreinte, ou encore haché (en anglais, message digest ou digest, hash).\nUne fonction de hachage cryptographique idéale possède les six propriétés suivantes :"
+   },
+   {
+    "chunk_id": "doc04_pNone_c0010",
+    "texte": "== Illustration ==\nVoici un exemple d'utilisation d'un hachage cryptographique :\nAlice propose un problème difficile de mathématiques à Bob, prétend qu'elle l'a résolu et défie Bob de le résoudre.\nBob veut bien essayer, mais il veut s'assurer qu'Alice ne bluffe pas.\nPour prouver sa bonne foi, Alice calcule la valeur de hachage de sa solution et la donne à Bob (tout en gardant sa solution secrète).\nSi Bob résout le problème, il peut ensuite en calculer la valeur de hachage (en utilisant le même algorithme qu'Alice) et la comparer avec celle donnée par Alice à l'étape précédente. Si la solution est unique, les valeurs de hachage doivent être les mêmes. Alice a bien trouvé la solution avant Bob.\nLe scénario précédent est un exemple d'une mise en gage simple. Dans la pratique, Alice et Bob seraient souvent des programmes informatiques et le secret serait quelque chose de moins facilement usurpée qu'une solution de puzzle."
+   }
+  ]
+ },
+ {
+  "question": "Quelles menaces (injection SQL, logiciels malveillants) la sécurité des SI doit-elle prévenir ?",
+  "reponse": "La sécurité des systèmes d'information doit prévenir deux principales menaces : l'injection SQL et les logiciels malveillants. Ces derniers peuvent être considérés comme une menace supplémentaire qui devrait également être prise en compte dans la protection des systèmes d'information.",
+  "sources": [
+   "[1] doc14_injection_sql.txt (score 0.872)",
+   "[2] doc01_sécurité_des_systèmes_d_information.txt (score 0.867)",
+   "[3] doc01_sécurité_des_systèmes_d_information.txt (score 0.859)"
+  ],
+  "config": "E11",
+  "qid": "q20",
+  "categorie": "multi",
+  "passages": [
+   {
+    "chunk_id": "doc14_pNone_c0000",
+    "texte": "La faille SQLi, abréviation de SQL Injection, soit injection SQL en français, est un groupe de méthodes d'exploitation de faille de sécurité d'une application interagissant avec une base de données. Elle permet d'injecter dans la requête SQL en cours un morceau de requête non prévu par le système et pouvant en compromettre la sécurité.\n== Types d'injections SQL ==\nIl existe plusieurs types d'injection SQL :"
+   },
+   {
+    "chunk_id": "doc01_pNone_c0028",
+    "texte": "actions préventives : on agit avant que le dysfonctionnement ne se produise ;\nactions d'amélioration : on améliore les performances d’un processus.\n== Notes et références ==\n== Voir aussi ==\n=== Bibliographie ===\nDaniel Guinier, Sécurité et qualité des systèmes d'information : Approche systémique, Masson, 1992, 298 p. (ISBN 978-2-225-82686-3).\nLaurent Bloch et Christophe Wolfhugel, Sécurité informatique : Principes et méthode, Paris, Eyrolles, 2011, 325 p. (ISBN 978-2-212-13233-5, lire en ligne).\nFernandez-Toro, Management de la sécurité de l'information. Implémentation ISO 27001 et audit de certification, Eyrolles, 2012.\nBernard Foray, La fonction RSSI (Responsable Sécurité Système d'Information) : Guide des pratiques et retours d'expérience - 2e édition, Dunod, 2011.\nLaurent Bloch et Christophe Wolfhugel, Sécurité informatique : Principes et méthodes à l'usage des DSI, RSSI et administrateurs, Eyrolles, 2009, 292 p. (ISBN 978-2-212-12525-2, lire en ligne)."
+   },
+   {
+    "chunk_id": "doc01_pNone_c0000",
+    "texte": "La sécurité des systèmes d’information (SSI) est l’ensemble des moyens techniques, organisationnels, juridiques et humains nécessaires à la mise en place de moyens visant à empêcher l'utilisation non autorisée, le mauvais usage, la modification ou le détournement du système d'information. Assurer la sécurité du système d'information est une activité du management du système d'information.\nLa sécurité est un enjeu majeur pour les entreprises. Elle n'est plus confinée uniquement au rôle de l’informaticien. Sa finalité à long terme est de maintenir la confiance des utilisateurs et des clients. La finalité à moyen terme est la cohérence de l’ensemble du système d’information. À court terme, l’objectif est que chacun ait accès aux informations dont il a besoin."
+   }
+  ]
+ },
+ {
+  "question": "Qu'est-ce qu'un pare-feu en informatique ?",
+  "reponse": "Un pare-feu en informatique est un système qui établit une barrière de protection contre les intrusions et les contaminations provenant de l'extérieur, permettant ainsi de protéger le trafic en confidentialité et intégrité et de filtrer ce qui passe dans le tunnel.",
+  "sources": [
+   "[1] doc05_pare_feu_informatique.txt (score 0.641)",
+   "[2] doc05_pare_feu_informatique.txt (score 0.633)",
+   "[3] doc15_logiciel_malveillant.txt (score 0.588)"
+  ],
+  "config": "E01",
+  "qid": "q01",
+  "categorie": "definition",
+  "passages": [
+   {
+    "chunk_id": "doc05_pNone_c0003",
+    "texte": "l'usage du terme pare-feu est donc métaphorique. Il représente un mur virtuel qui bloque tout ce qui tente d'entrer avec l'intention malveillante de nuire dans une machine ou un réseau (particulièrement les virus informatiques). Il établit une barrière de protection contre les intrusions et les contaminations venant de l’extérieur.\n\n== Fonctionnement général ==\n\nLe pare-feu est jusqu'à ces dernières années considéré comme une des pierres angulaires de la sécurité d'un réseau informatique. Il per"
+   },
+   {
+    "chunk_id": "doc05_pNone_c0008",
+    "texte": "fet nécessaire pour pouvoir à la fois protéger le trafic en confidentialité et intégrité et filtrer ce qui passe dans le tunnel. C'est le cas notamment de plusieurs produits du commerce nommés dans la liste ci-dessous.\n\n== Catégories de pare-feux ==\nLes pare-feux sont un des plus vieux équipements de sécurité informatique et, en tant que tel, ont subi de nombreuses évolutions. Suivant la génération du pare-feu ou son rôle précis, on peut les classer en différentes catégories.\n\n=== Pare-feu sans"
+   },
+   {
+    "chunk_id": "doc15_pNone_c0058",
+    "texte": "eu dangereux et peu répandus, étaient écrits par des programmeurs qui voulaient tester leurs propres capacités. D'autres, assez peu évolués, l'ont été par des étudiants en programmation informatique. Avec le développement d'Internet, des sites et des forums spécialisés, de nouvelles perspectives se sont ouvertes.\n\n=== Professionnels ===\nCertains anciens script kiddies ont continué à œuvrer dans le milieu de l'informatique underground. Ils forment désormais un réseau de professionnels très secret"
+   }
+  ]
+ },
+ {
+  "question": "Qu'est-ce que l'hameçonnage ?",
+  "reponse": "L'hameçonnage est une technique consistant à tromper les victimes en leur faisant croire qu'ils visent un service ou un produit légitime, tandis qu'en réalité ils se trouvent sur un site malveillant où leurs informations personnelles peuvent être volées. Cette méthode peut être utilisée via divers canaux, y compris par e-mail, SMS ou même par courrier physique.",
+  "sources": [
+   "[1] doc06_hameçonnage.txt (score 0.625)",
+   "[2] doc06_hameçonnage.txt (score 0.573)",
+   "[3] doc06_hameçonnage.txt (score 0.481)"
+  ],
+  "config": "E01",
+  "qid": "q02",
+  "categorie": "definition",
+  "passages": [
+   {
+    "chunk_id": "doc06_pNone_c0006",
+    "texte": "t généralement l'hameçonnage pour voler de l'argent ou des données personnelles qui peuvent être revendues au marché noir. Les cibles les plus courantes sont les services bancaires en ligne, les fournisseurs d'accès à internet, les sites de ventes aux enchères tels qu'eBay, et le système de paiement Paypal. Les adeptes de l'hameçonnage envoient habituellement des courriels à un grand nombre de victimes.\nTypiquement, les messages ainsi envoyés semblent émaner d'une société digne de confiance et s"
+   },
+   {
+    "chunk_id": "doc06_pNone_c0015",
+    "texte": "essemblant à celle ci-dessus, en écrivant le nom de domaine usurpé comme login. Par exemple, pour convaincre l'utilisateur que le site qu'il visite est bien www.societegenerale.fr, et que l'adresse IP du serveur de l'attaquant est 88.132.11.17, l'URL pouvait être « http://www.societegenerale.fr/espaceclient:id=56452575711&res=lorem-ipsum-dolor&quux=2&lang=frsessid=jP3ie3qjSebbZRsC0c9dpcLVe2cAh0sCza3jcX7mSuRzwY4N0v1DBB71DMKNkbS@88.132.11.17 ».\nDu fait de cette technique d'hameçonnage, les navigat"
+   },
+   {
+    "chunk_id": "doc06_pNone_c0002",
+    "texte": "nnelles de la victime et pourra dérober tout ce que la victime possède sur ce site. L'attaque peut aussi être réalisée par courrier électronique ou autres moyens électroniques comme un message sur un réseau social mobile. Lorsque cette technique utilise les SMS pour obtenir des renseignements personnels, elle s'appelle SMiShing.\n\n== Terminologie ==\n« Hameçonnage » est un néologisme québécois créé en avril 2004 par l'Office québécois de la langue française. En France, la Commission générale de te"
+   }
+  ]
+ },
+ {
+  "question": "Qu'est-ce qu'un rançongiciel ?",
+  "reponse": "Un rançongiciel est un logiciel malveillant qui prend en otage des données personnelles. Il chiffre ces données via une clé RSA secrète et demande une rançon pour les rendre accessibles à nouveau. Les rançongiciels peuvent également bloquer l'accès à une machine jusqu'à ce que cette rançon soit payée.",
+  "sources": [
+   "[1] doc07_rançongiciel.txt (score 0.632)",
+   "[2] doc07_rançongiciel.txt (score 0.613)",
+   "[3] doc07_rançongiciel.txt (score 0.590)"
+  ],
+  "config": "E01",
+  "qid": "q03",
+  "categorie": "definition",
+  "passages": [
+   {
+    "chunk_id": "doc07_pNone_c0003",
+    "texte": "0 rançongiciels, un chiffre en augmentation notamment dû aux différentes attaques de type WannaCry.\n\n== Mode opératoire ==\nUn rançongiciel se propage généralement de la même manière qu'un cheval de Troie (Trojan horse en anglais) : il s'insinue dans le système par exemple par le biais d'un Web Exploit ou d'une campagne de courriels malveillants. Il exécute ensuite une charge active (payload), par exemple un exécutable qui va chiffrer les fichiers de l'utilisateur sur son disque dur. Des rançongi"
+   },
+   {
+    "chunk_id": "doc07_pNone_c0000",
+    "texte": "Un rançongiciel (de l'anglais ransomware [ˈɹænsəmwɛɚ]), logiciel rançonneur, logiciel de rançon ou logiciel d'extorsion, est un logiciel malveillant qui prend en otage des données personnelles. Pour ce faire, un rançongiciel chiffre des données personnelles puis demande à leur propriétaire d'envoyer de l'argent en échange de la clé qui permettra de les déchiffrer.\nUn rançongiciel peut aussi bloquer l'accès de tout utilisateur à une machine jusqu'à ce qu'une clé ou un outil de débridage soit envo"
+   },
+   {
+    "chunk_id": "doc07_pNone_c0017",
+    "texte": "rançongiciel se diffuse principalement via des courriels infectés, déguisés en factures UPS, FedEx ou de banques américaines. Une fois activé, il chiffre les données personnelles de l'utilisateur via une clé RSA secrète – stockée sur des serveurs pirates – et demande une rançon (payable en bitcoins ou par des services externes comme GreenDot ou MoneyPack) pour les rendre à nouveau accessibles. Le message d'alerte s'accompagne d'un compte à rebours de 72 ou 100 heures qui menace de supprimer les"
+   }
+  ]
+ },
+ {
+  "question": "Qu'est-ce qu'une fonction de hachage cryptographique ?",
+  "reponse": "Une fonction de hachage cryptographique est une fonction qui prend une suite de bits de longueur quelconque en entrée (éventuellement la longueur est bornée, mais la borne est très élevée) et produit une valeur de hachage de longueur fixe en sortie. Ces fonctions sont conçues pour maintenir une certaine sécurité contre les attaques quantiques, notamment celles potentiellement menées par des adversaires avec des calculateurs quantiques. Elles sont à sens unique, ce qui signifie que la même entrée donne toujours le même résultat sortant, rendant difficile la déchiffrement de l'empreinte numérique.",
+  "sources": [
+   "[1] doc04_fonction_de_hachage_cryptographique.txt (score 0.776)",
+   "[2] doc02_cryptographie.txt (score 0.753)",
+   "[3] doc04_fonction_de_hachage_cryptographique.txt (score 0.737)"
+  ],
+  "config": "E01",
+  "qid": "q04",
+  "categorie": "definition",
+  "passages": [
+   {
+    "chunk_id": "doc04_pNone_c0005",
+    "texte": "s de hachage cryptographiques.\n\n== Propriétés ==\nLa plupart des fonctions de hachage cryptographiques sont conçues pour prendre une suite de bits de longueur quelconque en entrée (éventuellement la longueur est bornée, mais la borne est très élevée) et produire une valeur de hachage de longueur fixe en sortie.\nDans leur définition formelle, les fonctions de hachages cryptographiques possèdent dans le modèle standard différents niveaux de sécurité qui peuvent être requis, définis par les propriét"
+   },
+   {
+    "chunk_id": "doc02_pNone_c0042",
+    "texte": "aques utilisant un calculateur quantique, à cause de l'algorithme de Shor. La branche de la cryptographie visant à garantir la sécurité en présence d'un tel adversaire est la cryptographie post-quantique.\n\n=== Fonctions de hachage ===\n\nUne fonction de hachage est une fonction qui convertit un grand ensemble en un plus petit ensemble, l'empreinte. Il est impossible de la déchiffrer pour revenir à l'ensemble d'origine, ce n'est donc pas une technique de chiffrement.\nQuelques fonctions de hachage t"
+   },
+   {
+    "chunk_id": "doc04_pNone_c0001",
+    "texte": "e impossible sur le plan pratique. Pour cette raison, on dit d'une telle fonction qu'elle est à sens unique.\nEn raison de leur ubiquité, ces fonctions à sens unique ont été appelées les chevaux de trait de la cryptographie moderne. La donnée d'entrée de ces fonctions est souvent appelée message ; la valeur de sortie est souvent appelée valeur de hachage, empreinte numérique, empreinte, ou encore haché (en anglais, message digest ou digest, hash).\nUne fonction de hachage cryptographique idéale po"
+   }
+  ]
+ },
+ {
+  "question": "Qu'est-ce qu'une injection SQL ?",
+  "reponse": "Une injection SQL, ou SQL Injection, est un type spécifique d'attaque de faille de sécurité impliquant l'insertion de code SQL dans une requête entrante pour manipuler ou compromettre la base de données. Cette technique consiste à injecter une instruction SQL malveillante dans une requête SQL préparée, ce qui peut conduire à la récupération de données sensibles, à la modification de la base de données, ou même à la destruction de celle-ci.",
+  "sources": [
+   "[1] doc14_injection_sql.txt (score 0.784)",
+   "[2] doc14_injection_sql.txt (score 0.649)",
+   "[3] doc14_injection_sql.txt (score 0.596)"
+  ],
+  "config": "E01",
+  "qid": "q05",
+  "categorie": "definition",
+  "passages": [
+   {
+    "chunk_id": "doc14_pNone_c0000",
+    "texte": "La faille SQLi, abréviation de SQL Injection, soit injection SQL en français, est un groupe de méthodes d'exploitation de faille de sécurité d'une application interagissant avec une base de données. Elle permet d'injecter dans la requête SQL en cours un morceau de requête non prévu par le système et pouvant en compromettre la sécurité.\n\n== Types d'injections SQL ==\nIl existe plusieurs types d'injection SQL :\n\nla méthode blind based (associée à sa cousine la time based), qui permet de détourner l"
+   },
+   {
+    "chunk_id": "doc14_pNone_c0023",
+    "texte": "even et Hannaford Brothers.\nLe 24 juillet 2010, des attaques par injection SQL simultanées de Japon et de Chine parviennent à pénétrer la société NeoBeat qui gère des supermarchés sur internet et volent 12 191 données de cartes bancaires.\nLe 8 novembre 2010, un pirate roumain appelé TinKode utilise une attaque par injection SQL pour paralyser le site de la Royal Navy en Angleterre.\nLe 11 avril 2011, l’ensemble du réseau Barracuda est victime d’une attaque par injection SQL. Identifiants et adres"
+   },
+   {
+    "chunk_id": "doc14_pNone_c0024",
+    "texte": "1, l’ensemble du réseau Barracuda est victime d’une attaque par injection SQL. Identifiants et adresses emails des employés sont détournés.\nLe 1er juin 2011, le groupe appelé LulzSec est accusé d’une attaque par injection SQL contre le site de Sony. Au moins 1 million de clients se font voler coupons, clés d’activation et mot de passe.\nEn juillet 2012, Yahoo rapporte le vol de données de plus de 450,000 clients.\nEn août 2013, Yahoo rapporte le vol de données de plus de 1 milliard de comptes.\n\n=="
+   }
+  ]
+ },
+ {
+  "question": "Comment fonctionne le chiffrement asymétrique avec clé publique et clé privée ?",
+  "reponse": "Le chiffrement asymétrique avec clé publique et clé privée fonctionne ainsi :\n\n- Bob crée une paire de clés asymétriques : une clé publique et une clé privée.\n- Il diffuse sa clé publique à Alice.\n- Alice crée une paire de clés asymétriques : une clé publique et une clé privée.\n- Elle diffuse sa clé publique à Bob.\n- Pour envoyer des données chiffrées à Alice, Bob utilise sa propre clé publique pour chiffrer les données.\n- Alice utilise son propre clé privée pour déchiffrer ces données.\n- De même, pour recevoir des données chiffrées de Bob, Alice utilise sa propre clé publique pour chiffrer les données.\n- Bob utilise sa propre clé privée pour déchiffrer ces données.\n\nCela permet de garantir la confidentialité des communications car seulement l'expéditeur a accès à la clé privée nécessaire pour déchiffrer les données.",
+  "sources": [
+   "[1] doc03_cryptographie_asymétrique.txt (score 0.689)",
+   "[2] doc03_cryptographie_asymétrique.txt (score 0.671)",
+   "[3] doc03_cryptographie_asymétrique.txt (score 0.670)"
+  ],
+  "config": "E01",
+  "qid": "q06",
+  "categorie": "mecanisme",
+  "passages": [
+   {
+    "chunk_id": "doc03_pNone_c0050",
+    "texte": "e des informations chiffrées. Ces mécanismes sont eux aussi fondés sur le chiffrement asymétrique dont le principe est le suivant : Bob souhaite envoyer des données chiffrées à Alice en lui garantissant qu'il en est l'expéditeur.\n\nBob crée une paire de clés asymétriques : il définit une clé privée et diffuse librement sa clé publique (notamment à Alice)\nAlice crée une paire de clés asymétriques : elle définit une clé privée et diffuse librement sa clé publique (notamment à Bob)\nBob effectue un c"
+   },
+   {
+    "chunk_id": "doc03_pNone_c0001",
+    "texte": "peut être illustrée avec l'exemple du chiffrement à clé publique et privée, dont le but, comme tout chiffrement, est de garantir la confidentialité d'une donnée lors d'une transmission de celle-ci. Le terme asymétrique s'explique par le fait qu'il utilise deux clés différentes, l'une, la clé publique, pour chiffrer, l'autre, la clé privée, pour déchiffrer. L'utilisateur qui souhaite recevoir des messages engendre un tel couple de clés. Il ne transmet à personne la clé privée alors que la clé pub"
+   },
+   {
+    "chunk_id": "doc03_pNone_c0054",
+    "texte": "s : si l'on chiffre un message en utilisant la clé publique, alors on peut déchiffrer le message en utilisant la clé privée ; l'inverse est aussi possible : si l'on chiffre en utilisant la clé privée alors on peut déchiffrer en utilisant la clé publique.\n\n=== Certificats ===\nLa cryptographie asymétrique est également utilisée avec les certificats numériques, celui-ci contenant la clé publique de l'entité associée au certificat. La clé privée est quant à elle stockée au niveau de cette dernière e"
+   }
+  ]
+ },
+ {
+  "question": "Comment une attaque par déni de service distribué sature-t-elle un serveur ?",
+  "reponse": "Une attaque par déni de service distribué sature un serveur lorsque plusieurs machines hostile émettent des requêtes simultanées vers le serveur, saturant ainsi son système de traitement des requêtes. Cette technique consiste à diviser l'attaque en plusieurs parties, chacune envoyant des requêtes indépendantes, afin de gagner en puissance combinatoire.",
+  "sources": [
+   "[1] doc13_attaque_par_déni_de_service.txt (score 0.757)",
+   "[2] doc13_attaque_par_déni_de_service.txt (score 0.752)",
+   "[3] doc13_attaque_par_déni_de_service.txt (score 0.658)"
+  ],
+  "config": "E01",
+  "qid": "q07",
+  "categorie": "mecanisme",
+  "passages": [
+   {
+    "chunk_id": "doc13_pNone_c0051",
+    "texte": "nt que le service du serveur ne soit saturé et ne se retrouve donc hors-ligne.\nLes attaques par déni de service distribuées sont plus difficiles à contrer. Le principe même de l'attaque par déni de service distribuée est de diminuer les possibilités de stopper l'attaque. Celle-ci émanant de nombreuses machines hostiles aux adresses différentes, bloquer les adresses IP limite l'attaque mais ne l'arrête pas. Thomas Longstaff de l'université Carnegie-Mellon explique à ce sujet que : « En réalité, l"
+   },
+   {
+    "chunk_id": "doc13_pNone_c0015",
+    "texte": "une cible particulière. Avec la forte augmentation du nombre d’échanges commerciaux sur Internet, le nombre de chantages au déni de service a très fortement progressé.\n\n== Types d'attaques ==\nOn appelle « attaque par déni de service » toutes les actions ayant pour résultat la mise hors ligne d'un serveur. Techniquement, couper la connexion entre un serveur et un client, dans un but malfaisant, peut être considéré comme une attaque par déni de service. Dans les faits, les attaques par déni de ser"
+   },
+   {
+    "chunk_id": "doc13_pNone_c0002",
+    "texte": "loquer un serveur de fichiers, rendre impossible l'accès à un serveur web ou empêcher la distribution de courriel dans une entreprise.\nL'attaquant n'a pas forcément besoin de matériel sophistiqué. Ainsi, certaines attaques DoS peuvent être exécutées avec des ressources limitées contre un réseau de taille plus importante et plus moderne. On appelle parfois ce type d'attaque « attaque asymétrique » en raison de la différence de ressources entre les protagonistes.\nLes attaques en déni de service se"
+   }
+  ]
+ },
+ {
+  "question": "Comment le protocole TLS établit-il une connexion sécurisée ?",
+  "reponse": "Selon le contexte fourni, le protocole TLS établit une connexion sécurisée en effectuant plusieurs étapes :\n\n1. Le client et le serveur commencent par négocier la \"meilleure\" version du protocole disponible par tous deux.\n\n2. Au cours de cette phase de négociation, ils établissent la hauteur de protection requise.\n\n3. Ensuite, ils échangent des informations sur l'intégrité des données échangées et l'authentification du client.\n\n4. Ces informations peuvent être optionnelles selon les besoins spécifiques.\n\n5. Une fois ces paramètres établis, le protocole peut se concentrer sur l'échange de données sécurisé.\n\nCes étapes permettent aux parties de s'assurer que leur communication est sécurisée et protégée contre les attaques potentielles.",
+  "sources": [
+   "[1] doc10_transport_layer_security.txt (score 0.706)",
+   "[2] doc10_transport_layer_security.txt (score 0.664)",
+   "[3] doc10_transport_layer_security.txt (score 0.662)"
+  ],
+  "config": "E01",
+  "qid": "q08",
+  "categorie": "mecanisme",
+  "passages": [
+   {
+    "chunk_id": "doc10_pNone_c0003",
+    "texte": "lement implémentés au-dessus de la SSL/TLS, ce qui pour le HTTP a donné le protocole HTTPS. Plusieurs extensions de TLS sont venues étendre le protocole pour aider cette collaboration, par exemple l'extension SNI.\nUn groupe de travail spécial de l'IETF a permis la création de la TLS et de son équivalent en mode non-connecté UDP, la DTLS. Depuis sa récupération par l'IETF, le protocole TLS a connu quatre versions : TLS v1.0 en 1999, TLS v1.1 en 2006, TLS v1.2 en 2008 et TLS v1.3 en 2018.\n\n== Prés"
+   },
+   {
+    "chunk_id": "doc10_pNone_c0012",
+    "texte": "tions de hachage font que les deux protocoles ne sont pas directement interopérables. Cependant TLS, comme SSLv3, intègre un mécanisme de compatibilité ascendante avec les versions précédentes, c'est-à-dire qu'au début de la phase de négociation, le client et le serveur négocient la « meilleure » version du protocole disponible par tous deux. Pour des raisons de sécurité, détaillées dans la RFC 6176 parue en 2011, la compatibilité de TLS avec la version 2 de SSL est abandonnée.\nLa génération des"
+   },
+   {
+    "chunk_id": "doc10_pNone_c0002",
+    "texte": "'intégrité des données échangées ;\nde manière optionnelle, l'authentification du client (mais dans la réalité celle-ci est souvent assurée par la couche applicative).\nLe protocole est très largement utilisé, et sa mise en œuvre est facilitée par le fait que les protocoles de la couche application, comme le HTTP, n'ont pas à être profondément modifiés pour utiliser une connexion sécurisée, mais seulement implémentés au-dessus de la SSL/TLS, ce qui pour le HTTP a donné le protocole HTTPS. Plusieur"
+   }
+  ]
+ },
+ {
+  "question": "Comment un système de détection d'intrusion repère-t-il une attaque ?",
+  "reponse": "Un système de détection d'intrusion repère une attaque en analysant les signaux émis par la cible et en comparant ces signaux avec des règles de filtrage écrites par les utilisateurs. Ces règles peuvent être définies pour identifier diverses sortes d'activités malveillantes, comme des tentatives de brute force pour accéder à un compte, des scans de port, etc. Le système compare ensuite ces signaux contre ses règles pour déterminer si une telle activité correspond à une menace potentielle. Si une telle activité est identifiée, un signal d'alerte est envoyé afin que les administrateurs puissent agir rapidement.",
+  "sources": [
+   "[1] doc12_système_de_détection_d_intrusion.txt (score 0.797)",
+   "[2] doc12_système_de_détection_d_intrusion.txt (score 0.794)",
+   "[3] doc12_système_de_détection_d_intrusion.txt (score 0.757)"
+  ],
+  "config": "E01",
+  "qid": "q09",
+  "categorie": "mecanisme",
+  "passages": [
+   {
+    "chunk_id": "doc12_pNone_c0004",
+    "texte": "de détection d'intrusion ne se placera pas au même endroit dans l’architecture réseau. Celui-ci peut être placé en coupure du réseau, ou sur un hôte. De plus, la temporalité de l’analyse est un paramètre important, celui-ci peut produire son analyse en temps réel ou a posteriori.\nLes systèmes de détection d'intrusion vont se baser sur l'écriture de règles de filtrage écrites par les utilisateurs pour effectuer leurs analyses. Par exemple, pour le système de détection d'intrusion Snort, les règle"
+   },
+   {
+    "chunk_id": "doc12_pNone_c0002",
+    "texte": "mes de détection d'intrusion hôte.\nCertains IDS ont la possibilité de répondre aux menaces qu'ils ont détectées, ces IDS avec capacité de réponse sont des systèmes de prévention d'intrusion.\n\n== Description générale ==\nLes systèmes de détection d’intrusion sont des outils ayant pour objectifs de détecter des activités malicieuses sur la cible qu'ils surveillent. Une alerte sera déclenchée dès lors qu’un comportement malicieux est détecté. Les systèmes de détection d'intrusion sont utilisés en pl"
+   },
+   {
+    "chunk_id": "doc12_pNone_c0003",
+    "texte": "qu’un comportement malicieux est détecté. Les systèmes de détection d'intrusion sont utilisés en plus des solutions traditionnelles telles que les pare-feux, pour détecter différents types d'utilisation malicieuse de leur cible qui ne peuvent être détectée par ces dernières. Pour cela, de nombreux paramètres doivent être pris en compte selon ce que l’on cherche à surveiller. En effet, le système de détection d'intrusion ne se placera pas au même endroit dans l’architecture réseau. Celui-ci peut"
+   }
+  ]
+ },
+ {
+  "question": "Comment un VPN protège-t-il les communications ?",
+  "reponse": "Selon le contexte fourni :\n\nLe protocole OpenVPN peut être utilisé pour protéger les communications en fournissant une connexion sécurisée via un tunnel de données. Il utilise un chiffrement étendu (ECDHE) pour assurer la confidentialité des données et un certificat SSL pour confirmer l'hôte distant. En plus, OpenVPN offre une fonctionnalité de kill switch qui interrompt automatiquement le réseau si le service de connexion est arrêté, ce qui contribue à la sécurité des communications.",
+  "sources": [
+   "[1] doc11_réseau_privé_virtuel.txt (score 0.717)",
+   "[2] doc11_réseau_privé_virtuel.txt (score 0.706)",
+   "[3] doc11_réseau_privé_virtuel.txt (score 0.689)"
+  ],
+  "config": "E01",
+  "qid": "q10",
+  "categorie": "mecanisme",
+  "passages": [
+   {
+    "chunk_id": "doc11_pNone_c0014",
+    "texte": "protocoles supplémentaires tels que OpenVPN.\n\n=== Kill switch ===\nSi le VPN se déconnecte, le trafic sera généralement automatiquement redirigé par défaut sur le réseau classique. On perd alors la sécurité du VPN sans toujours que cela se remarque. On ajoute alors un programme dit \"kill switch\" qui coupera automatiquement le réseau et garantira ainsi la sécurité.\n\n== Serveur VPN ==\n\n== Aspects généraux ==\n\n=== Chiffrement ===\nLes connexions VPN ne sont pas nécessairement chiffrées. Cependant, s"
+   },
+   {
+    "chunk_id": "doc11_pNone_c0011",
+    "texte": "isent des réseaux privés virtuels (VPN), donc non contrôlés par le gouvernement. La communauté scientifique internationale (relayée par la revue Science) craint que cette mesure puisse « sérieusement éroder la capacité des scientifiques chinois à rester en contact avec des pairs à l'étranger ».\n\n=== VPN sur les routeurs ===\nAvec l’utilisation croissante des VPN, beaucoup ont commencé à déployer la connectivité VPN sur les routeurs. Ainsi, l’objectif étant de renforcer la sécurité et le chiffreme"
+   },
+   {
+    "chunk_id": "doc11_pNone_c0003",
+    "texte": "iciel de VPN, créant un tunnel entre eux. Les ordinateurs connectés au VPN sont ainsi sur le même réseau local (virtuel), ce qui permet de passer outre à d'éventuelles restrictions sur le réseau (comme des pare-feux ou des proxys).\n\n=== Les principales techniques pour les postes clients ===\n\n==== Le VPN SSL ====\n\nAussi appelé « clientless », car il ne nécessite pas l'installation d'un logiciel client ; un navigateur Web compatible avec l’ouverture des sessions HTTPS SSL/TLS est suffisant.\nUn tun"
+   }
+  ]
+ },
+ {
+  "question": "Quels sont les types de systèmes de détection d'intrusion (réseau, hôte) ?",
+  "reponse": "Selon le contexte fourni :\n\n- Les systèmes de détection d'intrusion réseaux (NIDS) sont les IDS les plus répandus. Ils analysent les événements propres au trafic réseau.\n- Les systèmes de détection d'intrusion hôte analytent les événements au niveau du système d'exploitation.",
+  "sources": [
+   "[1] doc12_système_de_détection_d_intrusion.txt (score 0.841)",
+   "[2] doc12_système_de_détection_d_intrusion.txt (score 0.835)",
+   "[3] doc12_système_de_détection_d_intrusion.txt (score 0.831)"
+  ],
+  "config": "E01",
+  "qid": "q11",
+  "categorie": "precis",
+  "passages": [
+   {
+    "chunk_id": "doc12_pNone_c0024",
+    "texte": "mme ou étant des systèmes de détection d'intrusion hôtes (analysant les événements au niveau du système d'exploitation), ou réseaux (analysant les événements propres au trafic réseau).\n\n=== Systèmes de détection d'intrusion réseaux ===\n\nLes systèmes de détection d'intrusion réseaux (ou NIDS : Network Intrusion Detection System) sont les IDS les plus répandus. Ce sont des outils très utiles pour l'administrateur réseaux qui va pouvoir, en temps réel, comprendre ce qui se passe sur son réseau et p"
+   },
+   {
+    "chunk_id": "doc12_pNone_c0004",
+    "texte": "de détection d'intrusion ne se placera pas au même endroit dans l’architecture réseau. Celui-ci peut être placé en coupure du réseau, ou sur un hôte. De plus, la temporalité de l’analyse est un paramètre important, celui-ci peut produire son analyse en temps réel ou a posteriori.\nLes systèmes de détection d'intrusion vont se baser sur l'écriture de règles de filtrage écrites par les utilisateurs pour effectuer leurs analyses. Par exemple, pour le système de détection d'intrusion Snort, les règle"
+   },
+   {
+    "chunk_id": "doc12_pNone_c0002",
+    "texte": "mes de détection d'intrusion hôte.\nCertains IDS ont la possibilité de répondre aux menaces qu'ils ont détectées, ces IDS avec capacité de réponse sont des systèmes de prévention d'intrusion.\n\n== Description générale ==\nLes systèmes de détection d’intrusion sont des outils ayant pour objectifs de détecter des activités malicieuses sur la cible qu'ils surveillent. Une alerte sera déclenchée dès lors qu’un comportement malicieux est détecté. Les systèmes de détection d'intrusion sont utilisés en pl"
+   }
+  ]
+ },
+ {
+  "question": "Quels algorithmes de hachage courants existent (MD5, SHA-1, SHA-256) ?",
+  "reponse": "MD5, SHA-1, SHA-256 [1]",
+  "sources": [
+   "[1] doc02_cryptographie.txt (score 0.703)",
+   "[2] doc04_fonction_de_hachage_cryptographique.txt (score 0.635)",
+   "[3] doc04_fonction_de_hachage_cryptographique.txt (score 0.600)"
+  ],
+  "config": "E01",
+  "qid": "q12",
+  "categorie": "precis",
+  "passages": [
+   {
+    "chunk_id": "doc02_pNone_c0043",
+    "texte": "'ensemble d'origine, ce n'est donc pas une technique de chiffrement.\nQuelques fonctions de hachage très utilisées :\n\nMD5 ;\nSHA-1 ;\nSHA-256 ;\net d'autres ; voir cette liste plus complète d'algorithmes de hachage.\nL'empreinte d'un message ne dépasse généralement pas 256 bits (maximum 512 bits pour SHA-512) et permet de vérifier son intégrité.\n\n== Communauté ==\nProjet NESSIE\nAdvanced Encryption Standard process\nLes cryptologues sont des experts en cryptologie : ils conçoivent, analysent et cassent"
+   },
+   {
+    "chunk_id": "doc04_pNone_c0026",
+    "texte": "t considérée comme la preuve que le fichier lui-même est authentique.\nDes valeurs de hachage obtenues par les algorithmes MD5, SHA-1 ou SHA-2 sont parfois affichées avec les fichiers correspondants sur des sites Web ou des forums informatiques pour permettre la vérification de l'intégrité des fichiers. Cette pratique établit une chaîne de confiance pourvu que les valeurs de hachage soient affichées sur un site sécurisé par HTTPS.\nLa sécurité de la fonction de hachage utilisée, en particulier la"
+   },
+   {
+    "chunk_id": "doc04_pNone_c0012",
+    "texte": "SHA-1 et la plupart des SHA-2) sont vulnérables à des attaques qui allongent la longueur du message : en effet, si hachage(m1) et la longueur de m1 sont connus, en choisissant un m2 approprié, un attaquant peut calculer hachage(m1 || m2) où || désigne la concaténation. Cette particularité peut être utilisée pour briser des algorithmes d'authentification fondés sur des fonctions de hachage. Les HMAC (en anglais Keyed-Hash Message Authentication Code) permet de corriger cette faiblesse.\nOn pourra"
+   }
+  ]
+ },
+ {
+  "question": "Quel est le rôle d'une autorité de certification dans une PKI ?",
+  "reponse": "L'erreur mentionnée dans le contexte est due au fait qu'il y ait une confusion entre le terme \"autorité de certification\" et \"infrastructure de gestion de clés\". En réalité, il existe plusieurs modèles d'infrastructures de gestion de clés, dont l'autorité de certification est un modèle parmi d'autres. Cette confusion peut provenir du terme \"PKIX\", qui est lié aux autorités de certification et aux certificats X.509.",
+  "sources": [
+   "[1] doc09_infrastructure_à_clés_publiques.txt (score 0.793)",
+   "[2] doc09_infrastructure_à_clés_publiques.txt (score 0.671)",
+   "[3] doc10_transport_layer_security.txt (score 0.667)"
+  ],
+  "config": "E01",
+  "qid": "q13",
+  "categorie": "precis",
+  "passages": [
+   {
+    "chunk_id": "doc09_pNone_c0002",
+    "texte": "st d'assimiler le terme « infrastructure de gestion de clés » à « autorité de certification ». Il existe en fait plusieurs modèles d'IGC décrits dans la suite de cet article, l'autorité de certification étant un modèle parmi d'autres. Cette erreur provient probablement du terme PKIX, pour PKI X.509, qui est lui bien associé aux autorités de certification et aux certificats X.509.\n\n== Description de l'infrastructure à clés publiques ==\n\n=== Rôle d'une infrastructure à clés publiques ===\nUne infra"
+   },
+   {
+    "chunk_id": "doc09_pNone_c0006",
+    "texte": "tion de clés (IGC). Chacun de ces modèles permet d'obtenir une clé publique à partir d'un identifiant, leur mise en œuvre, les garanties apportées et les risques associés étant différents. Sans exhaustivité, nous pouvons notamment distinguer :\n\nles autorités de certification ;\nla toile de confiance ;\nDANE ;\nl'usage de la blockchain (par exemple : La Monnaie Libre Ğ1)\n\n== Notes et références ==\n\n== Voir aussi ==\n\n=== Articles connexes ===\nAutorité de certification\nAutorité d’enregistrement\nIDnomi"
+   },
+   {
+    "chunk_id": "doc10_pNone_c0023",
+    "texte": "u serveur en utilisant les clés publiques contenues dans les certificats des autorités de certifications (AC) (intégrées par défaut dans les navigateurs).\nSi l'une d'entre elles fonctionne, le client en déduit le nom de l'autorité de certification qui a signé le certificat envoyé par le serveur. Il vérifie que celui-ci n'est pas expiré puis envoie une demande OCSP à cette autorité pour vérifier que le certificat du serveur n'a pas été révoqué.\nSi aucune d'entre elles ne fonctionne, le client ten"
+   }
+  ]
+ },
+ {
+  "question": "Quels sont les facteurs d'authentification forte ?",
+  "reponse": "Selon le contexte fourni, les facteurs d'authentification forte incluent :\n\n1. Facteur mémoriel : ce que l'entité connaît (un mot de passe, un code confidentiel, une phrase secrète, etc.)\n2. Facteur matériel : ce que l'entité détient (un mobile multifonction, une carte magnétique, une radio-identification, une clé USB, un assistant virtuel)\n\nCes facteurs doivent être distincts pour renforcer la sécurité et rendre la tâche plus complexe pour un attaquant.",
+  "sources": [
+   "[1] doc08_authentification_forte.txt (score 0.793)",
+   "[2] doc08_authentification_forte.txt (score 0.769)",
+   "[3] doc08_authentification_forte.txt (score 0.703)"
+  ],
+  "config": "E01",
+  "qid": "q14",
+  "categorie": "precis",
+  "passages": [
+   {
+    "chunk_id": "doc08_pNone_c0005",
+    "texte": "aucune preuve matérielle ne permet de s'assurer de son engagement dans la transaction.\nEn synthèse, la charge de la preuve émanant d'un tiers de confiance distingue l'identification de l'authentification en cas de litige ou de contestation.\n\n== Les facteurs de l'authentification forte ==\nLes systèmes d'authentification simple utilisent un seul facteur (en général un facteur mémoriel tel qu'un mot de passe).\nLe principe de l'authentification forte est d'utiliser au moins deux facteurs de nature"
+   },
+   {
+    "chunk_id": "doc08_pNone_c0006",
+    "texte": "de passe).\nLe principe de l'authentification forte est d'utiliser au moins deux facteurs de nature distincte afin de rendre la tâche plus compliquée à un éventuel attaquant.\nLes facteurs d'authentification sont classiquement présentés comme suit :\n\nfacteur mémoriel ; ce que l'entité connaît (un mot de passe, un code confidentiel, une phrase secrète, etc.) ;\nfacteur matériel ; ce que l'entité détient (un mobile multifonction, une carte magnétique, une radio-identification, une clé USB, un assist"
+   },
+   {
+    "chunk_id": "doc08_pNone_c0011",
+    "texte": "voûte » supportant ces cinq principes.\nCette approche est toutefois modulée officiellement par l'Agence nationale de la sécurité des systèmes d'information (ANSSI) dans son référentiel général de sécurité (RGS) qui précise que la mise en place de la procédure « d'authentification forte » des utilisateurs doit être définie en fonction des besoins des applications mises à disposition par les prestataires de services. Autrement dit ce degré authentification n'est pas la règle.\n\n=== L'authentificat"
+   }
+  ]
+ },
+ {
+  "question": "Quels sont les types de logiciels malveillants (virus, ver, cheval de Troie) ?",
+  "reponse": "Les types de logiciels malveillants mentionnés dans le contexte sont :\n\n- Virus\n- Vers \n- Chevaux de Troie",
+  "sources": [
+   "[1] doc15_logiciel_malveillant.txt (score 0.749)",
+   "[2] doc15_logiciel_malveillant.txt (score 0.690)",
+   "[3] doc15_logiciel_malveillant.txt (score 0.669)"
+  ],
+  "config": "E01",
+  "qid": "q15",
+  "categorie": "precis",
+  "passages": [
+   {
+    "chunk_id": "doc15_pNone_c0001",
+    "texte": "par courriel) ou le téléchargement automatique d'un fichier par exemple.\nDe nos jours, le terme « virus » est souvent employé, à tort, pour désigner toutes sortes de logiciels malveillants. En effet, les maliciels englobent les virus, les vers, les chevaux de Troie, ainsi que d'autres menaces. La catégorie des virus informatiques, qui a longtemps été la plus répandue, a cédé sa place aux chevaux de Troie en 2005.\n\n== Terminologie ==\nLe terme « logiciel malveillant », dont l'usage est préconisé"
+   },
+   {
+    "chunk_id": "doc15_pNone_c0002",
+    "texte": "de Troie en 2005.\n\n== Terminologie ==\nLe terme « logiciel malveillant », dont l'usage est préconisé par la Commission générale de terminologie et de néologie en France, est une traduction du mot anglais « malware », qui est une contraction de « malicious » (qui signifie « malveillant », et non « malicieux ») et « software » (« logiciel »). Les synonymes utilisés sont : « maliciel », « logiciel nuisible », « logiciel pernicieux » (variante essentiellement employée au Canada), « pourriciel », « an"
+   },
+   {
+    "chunk_id": "doc15_pNone_c0069",
+    "texte": "rederick Cohen, alors étudiant en ingénierie à l’Université de Californie du Sud, a présenté un prototype de programme malveillant dans le cadre d’un séminaire en informatique; programme que son professeur, Leonard Adleman, a par la suite baptisé comme virus informatique.\n\n== Détention et distribution ==\nLa possession et la distribution de logiciel malveillant est très strictement encadrée dans le droit français. En effet, il est strictement illégal de détenir ou de partager un malware sans rais"
+   }
+  ]
+ },
+ {
+  "question": "Comment la cryptographie asymétrique et les certificats permettent-ils d'authentifier un site web via TLS ?",
+  "reponse": "Selon le contexte fourni :\n\n1. La cryptographie asymétrique utilise deux clés différentes : une clé publique et une clé privée.\n2. Les certificats numériques sont utilisés pour vérifier l'authenticité d'un site web.\n3. Le certificat contient la clé publique du propriétaire du site.\n4. Lorsqu'un utilisateur visite un site web HTTPS, son navigateur vérifie si le certificat est valide auprès d'un autorité de certification.\n5. Si le certificat est valable, le navigateur confirme qu'il appartient au propriétaire du site et non à un tiers mal intentionné.\n6. Cette vérification assure que le site est bien celui qu'il prétend être et non un spéculateur ou un pirate informatique.",
+  "sources": [
+   "[1] doc10_transport_layer_security.txt (score 0.699)",
+   "[2] doc10_transport_layer_security.txt (score 0.692)",
+   "[3] doc03_cryptographie_asymétrique.txt (score 0.682)"
+  ],
+  "config": "E01",
+  "qid": "q16",
+  "categorie": "multi",
+  "passages": [
+   {
+    "chunk_id": "doc10_pNone_c0019",
+    "texte": "ions précédentes à partir du printemps 2020.\nHTTPS Everywhere est une extension pour navigateur web qui permet d'étendre l'usage du SSL/TLS sur certains sites. Elle active le chiffrement sur les pages où il est normalement désactivé. Ceci ne peut évidemment fonctionner que si le site en question supporte déjà TLS. L'extension est maintenue conjointement par le projet Tor et l'EFF depuis 2010.\n\n=== Authentification par certificat numérique ===\nDans la majorité des cas, l'utilisateur authentifie l"
+   },
+   {
+    "chunk_id": "doc10_pNone_c0006",
+    "texte": "tilisateur s'identifie sur un site…\nAvec un système SSL, la sécurité a été améliorée et les risques pour le client grandement réduits, comparés à l'époque où le paiement par internet était encore une technologie émergente. Bien que, comme tout système de chiffrement, le SSL/TLS ne pourra jamais être totalement infaillible, le grand nombre de banques et de sites de commerce électronique l'utilisant pour protéger les transactions de leurs clients est considéré comme un gage de sa résistance aux at"
+   },
+   {
+    "chunk_id": "doc03_pNone_c0000",
+    "texte": "La cryptographie asymétrique, ou cryptographie à clé publique est un domaine relativement récent de la cryptographie. Elle permet d'assurer la confidentialité d'une communication, ou d'authentifier les participants, sans que cela repose sur une donnée secrète partagée entre ceux-ci, contrairement à la cryptographie symétrique qui nécessite ce secret partagé préalable.\nLa cryptographie asymétrique peut être illustrée avec l'exemple du chiffrement à clé publique et privée, dont le but, comme tout"
+   }
+  ]
+ },
+ {
+  "question": "Quels moyens (pare-feu, détection d'intrusion) aident à se protéger d'un déni de service ?",
+  "reponse": "Je ne sais pas d'après les documents.",
+  "sources": [
+   "[1] doc12_système_de_détection_d_intrusion.txt (score 0.720)",
+   "[2] doc12_système_de_détection_d_intrusion.txt (score 0.707)",
+   "[3] doc12_système_de_détection_d_intrusion.txt (score 0.706)"
+  ],
+  "config": "E01",
+  "qid": "q17",
+  "categorie": "multi",
+  "passages": [
+   {
+    "chunk_id": "doc12_pNone_c0045",
+    "texte": "dans le réseau ainsi que la topologie du réseau. De ce fait, les systèmes de détection d'intrusion traditionnels ne peuvent pas directement être appliqués aux réseaux de capteurs. Néanmoins, de nombreuses avancées ont été présentées au cours des années 2000-2010 pour pallier cette problématique.\n\n== Systèmes de prévention d'intrusion ==\n\n=== Principe ===\nContrairement aux systèmes de détection d'intrusion qui se contentent d'analyser des données pour émettre des alertes, les systèmes de prévent"
+   },
+   {
+    "chunk_id": "doc12_pNone_c0002",
+    "texte": "mes de détection d'intrusion hôte.\nCertains IDS ont la possibilité de répondre aux menaces qu'ils ont détectées, ces IDS avec capacité de réponse sont des systèmes de prévention d'intrusion.\n\n== Description générale ==\nLes systèmes de détection d’intrusion sont des outils ayant pour objectifs de détecter des activités malicieuses sur la cible qu'ils surveillent. Une alerte sera déclenchée dès lors qu’un comportement malicieux est détecté. Les systèmes de détection d'intrusion sont utilisés en pl"
+   },
+   {
+    "chunk_id": "doc12_pNone_c0004",
+    "texte": "de détection d'intrusion ne se placera pas au même endroit dans l’architecture réseau. Celui-ci peut être placé en coupure du réseau, ou sur un hôte. De plus, la temporalité de l’analyse est un paramètre important, celui-ci peut produire son analyse en temps réel ou a posteriori.\nLes systèmes de détection d'intrusion vont se baser sur l'écriture de règles de filtrage écrites par les utilisateurs pour effectuer leurs analyses. Par exemple, pour le système de détection d'intrusion Snort, les règle"
+   }
+  ]
+ },
+ {
+  "question": "Quel lien entre hameçonnage et rançongiciel, et comment l'authentification forte réduit-elle le risque ?",
+  "reponse": "L'hameçonnage consiste à tromper l'utilisateur en lui faisant croire qu'il est sur le site correct, tandis que le rançongiciel utilise des techniques similaires pour cacher ses intentions malveillantes. L'authentification forte réduit le risque en ajoutant un deuxième facteur de sécurité, ce qui rend plus difficile pour un tiers de confiance de compromettre l'identité de l'utilisateur sans autorisation.",
+  "sources": [
+   "[1] doc08_authentification_forte.txt (score 0.592)",
+   "[2] doc07_rançongiciel.txt (score 0.523)",
+   "[3] doc06_hameçonnage.txt (score 0.523)"
+  ],
+  "config": "E01",
+  "qid": "q18",
+  "categorie": "multi",
+  "passages": [
+   {
+    "chunk_id": "doc08_pNone_c0005",
+    "texte": "aucune preuve matérielle ne permet de s'assurer de son engagement dans la transaction.\nEn synthèse, la charge de la preuve émanant d'un tiers de confiance distingue l'identification de l'authentification en cas de litige ou de contestation.\n\n== Les facteurs de l'authentification forte ==\nLes systèmes d'authentification simple utilisent un seul facteur (en général un facteur mémoriel tel qu'un mot de passe).\nLe principe de l'authentification forte est d'utiliser au moins deux facteurs de nature"
+   },
+   {
+    "chunk_id": "doc07_pNone_c0003",
+    "texte": "0 rançongiciels, un chiffre en augmentation notamment dû aux différentes attaques de type WannaCry.\n\n== Mode opératoire ==\nUn rançongiciel se propage généralement de la même manière qu'un cheval de Troie (Trojan horse en anglais) : il s'insinue dans le système par exemple par le biais d'un Web Exploit ou d'une campagne de courriels malveillants. Il exécute ensuite une charge active (payload), par exemple un exécutable qui va chiffrer les fichiers de l'utilisateur sur son disque dur. Des rançongi"
+   },
+   {
+    "chunk_id": "doc06_pNone_c0015",
+    "texte": "essemblant à celle ci-dessus, en écrivant le nom de domaine usurpé comme login. Par exemple, pour convaincre l'utilisateur que le site qu'il visite est bien www.societegenerale.fr, et que l'adresse IP du serveur de l'attaquant est 88.132.11.17, l'URL pouvait être « http://www.societegenerale.fr/espaceclient:id=56452575711&res=lorem-ipsum-dolor&quux=2&lang=frsessid=jP3ie3qjSebbZRsC0c9dpcLVe2cAh0sCza3jcX7mSuRzwY4N0v1DBB71DMKNkbS@88.132.11.17 ».\nDu fait de cette technique d'hameçonnage, les navigat"
+   }
+  ]
+ },
+ {
+  "question": "Comment le hachage et la cryptographie asymétrique se combinent-ils pour la signature numérique ?",
+  "reponse": "Selon le contexte fourni :\n\n1. La fonction de hachage cryptographiquement sûre permet de créer une empreinte numérique unique pour chaque message entrant, ce qui aide à identifier facilement les messages similaires.\n\n2. La cryptographie asymétrique utilise des fonctions à sens unique et à trappe secrète pour garantir la confidentialité et l'intégrité des messages. \n\n3. Les fonctions à sens unique sont utilisées pour chiffrer les messages avant leur transmission, rendant difficile leur lecture par des tiers non autorisés.\n\n4. Une fois le message chiffré, il est signé avec la clé privée de l'expéditeur, ce qui assure que seulement celui qui a la clé privée pourrait déchiffrer le message.\n\n5. L'autorisation de signer un message est émise par la clé publique de l'expéditeur, ce qui permet aux destinataires de vérifier l'authenticité du message.\n\n6. Le processus de signature numérique implique donc la création d'une empreinte numérique (hachage) du message, sa signature avec la clé privée, puis la validation de cette signature avec la clé publique de l'expéditeur.\n\nCela permet de garantir la confidentialité, l'intégrité et l'authenticité des messages, en combinant les principes",
+  "sources": [
+   "[1] doc04_fonction_de_hachage_cryptographique.txt (score 0.707)",
+   "[2] doc03_cryptographie_asymétrique.txt (score 0.695)",
+   "[3] doc03_cryptographie_asymétrique.txt (score 0.690)"
+  ],
+  "config": "E01",
+  "qid": "q19",
+  "categorie": "multi",
+  "passages": [
+   {
+    "chunk_id": "doc04_pNone_c0011",
+    "texte": "malveillant ne peut pas remplacer ou modifier les données d'entrée sans changer son empreinte numérique. Ainsi, si deux chaînes ont la même empreinte numérique, on peut être très confiant dans le fait qu'elles sont identiques.\nUne fonction de hachage cryptographiquement sûre peut tout de même avoir des propriétés indésirables. Actuellement, des fonctions populaires de hachage cryptographique (MD5, SHA-1 et la plupart des SHA-2) sont vulnérables à des attaques qui allongent la longueur du message"
+   },
+   {
+    "chunk_id": "doc03_pNone_c0015",
+    "texte": "chiffrement, de signature numérique, d'accord de clé et d'autres techniques ont été développées, notamment le cryptosystème Rabin, le chiffrement ElGamal, le DSA et la cryptographie à courbe elliptique.\n\n== Fonctionnement ==\n\n=== Principe général ===\nLa cryptographie asymétrique, ou cryptographie à clé publique est fondée sur l'existence de fonctions à sens unique et à trappe secrète.\nLes fonctions à sens unique sont des fonctions mathématiques telles qu'une fois appliquées à un message, il est"
+   },
+   {
+    "chunk_id": "doc03_pNone_c0005",
+    "texte": "sage que n'importe qui peut déchiffrer avec la clé publique de l'expéditeur,garantit que le message est chiffré par l'expéditeur, seul à posséder la clé privée ; c'est le mécanisme utilisé par la signature numérique pour authentifier l'auteur d'un message.\n\n== Histoire ==\n\n=== Concept ===\nLe concept de cryptographie à clé publique — autre nom de la cryptographie asymétrique — est généralement attribué à Whitfield Diffie et à Martin Hellman qui l'ont présenté au public à la National Computer Conf"
+   }
+  ]
+ },
+ {
+  "question": "Quelles menaces (injection SQL, logiciels malveillants) la sécurité des SI doit-elle prévenir ?",
+  "reponse": "Les menaces que la sécurité des systèmes informatiques (SI) doit prévenir incluent notamment l'injection SQL et les logiciels malveillants. Ces derniers peuvent provoquer des vulnérabilités potentiellement dangereuses dans les systèmes, tandis qu'les injections SQL permettent aux pirates d'introduire des instructions spécifiques dans les requêtes SQL, ce qui peut compromettre la confidentialité, la fiabilité ou même la disponibilité des données stockées dans la base de données.",
+  "sources": [
+   "[1] doc14_injection_sql.txt (score 0.759)",
+   "[2] doc14_injection_sql.txt (score 0.656)",
+   "[3] doc14_injection_sql.txt (score 0.634)"
+  ],
+  "config": "E01",
+  "qid": "q20",
+  "categorie": "multi",
+  "passages": [
+   {
+    "chunk_id": "doc14_pNone_c0000",
+    "texte": "La faille SQLi, abréviation de SQL Injection, soit injection SQL en français, est un groupe de méthodes d'exploitation de faille de sécurité d'une application interagissant avec une base de données. Elle permet d'injecter dans la requête SQL en cours un morceau de requête non prévu par le système et pouvant en compromettre la sécurité.\n\n== Types d'injections SQL ==\nIl existe plusieurs types d'injection SQL :\n\nla méthode blind based (associée à sa cousine la time based), qui permet de détourner l"
+   },
+   {
+    "chunk_id": "doc14_pNone_c0021",
+    "texte": "onsacré à la sécurité informatique et s’empare des données de la base client.\nLe 29 mars 2006, un pirate s’attaque par une injection SQL au site officiel du tourisme indien appartenant au gouvernement.\nEn janvier 2008, des dizaines de milliers de PC sont infectées par une injection SQL automatique exploitant une faille de sécurité de Microsoft SQL Server.\nLe 13 avril 2008 survient le vol de 10 597 numéros de sécurité sociale américains.\nLe 17 août 2009, le département de la justice américaine id"
+   },
+   {
+    "chunk_id": "doc14_pNone_c0023",
+    "texte": "even et Hannaford Brothers.\nLe 24 juillet 2010, des attaques par injection SQL simultanées de Japon et de Chine parviennent à pénétrer la société NeoBeat qui gère des supermarchés sur internet et volent 12 191 données de cartes bancaires.\nLe 8 novembre 2010, un pirate roumain appelé TinKode utilise une attaque par injection SQL pour paralyser le site de la Royal Navy en Angleterre.\nLe 11 avril 2011, l’ensemble du réseau Barracuda est victime d’une attaque par injection SQL. Identifiants et adres"
+   }
+  ]
+ }
+]
